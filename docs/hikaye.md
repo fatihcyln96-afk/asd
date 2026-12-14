@@ -82,7 +82,9 @@ Ve felakete yol açan kristal artık Kırlangıç'ın enerji çekirdeğinde.
 | 4 | Psyche (Asteroit Kuşağı) | Demir Kalp | Ağır Radyasyon Kalkanı, ilk sinyal |
 | 5 | Merkür | Güneşin Eşiği | Güneş enerjisi, Veyari'nin hatası |
 | 6 | Satürn, Uranüs, Neptün | Nabzın Peşinde | Rüzgâr Sabitleyici, sinyalin kaynağı |
-| 7 | Jüpiter | Uyuyan Gemi | Yıldızlararası kaplama → Güneş Sistemi'nden çıkış |
+| 7 | Jüpiter | Uyuyan Gemi | Yıldızlararası kaplama, geminin geldiği yer → Güneş Sistemi'nden çıkış |
+| 8+ | Yıldızlararası yolculuk | (taslak) | Yoldaki gezegenler ve gemilerden yeni geliştirmeler |
+| Son | Geminin geldiği gezegen | (taslak) | Nihai hedef |
 
 ---
 
@@ -440,7 +442,7 @@ Güneş Sistemi'nde Veyari dışında **başka medeniyet yok**. Ama Güneş Sist
 8. **Karakutu:** Us karakutuya bağlanır ve kayıtları kullanarak mürettebatın **dilini çözer**
    (Veyari dilini Fısıldayan Küre ile çözdüğü gibi). Kayıtlar parça parça açılır ve gerçek ortaya çıkar.
 9. **Kaplama:** Us, kaplamadan bir örnek alır ve garajda analiz eder. Kırlangıç'ın gövdesine entegre edilir.
-   **Bu geliştirmeyle Kırlangıç artık Güneş Sistemi'nin dışına çıkabilir.**
+   **Bu geliştirmeyle Kırlangıç artık Güneş Sistemi'nin dışına çıkabilir.** Hedef: geminin geldiği uzak gezegen.
    > *"Bu kaplamayla yıldızlararası boşluğa dayanabiliriz. Onların gemisi bize yolu açtı."*
 10. **Bölüm sonu (Güneş Sistemi'nin sonu):** Kırlangıç, Güneş Sistemi'nden ayrılır.
 
@@ -471,6 +473,7 @@ Us üniteye **bağlanmaz**; yalnızca dışarıdan, kıyafetin tarayıcısıyla 
 > Ve bağlanıp öğrenmeyeceğim."*
 
 Ünitenin içinde bir şeyin hâlâ uykuda olup olmadığı **bilinmez**. Us'un hissettiği tedirginlik buradan gelir.
+**Koruyan uyanmaz**: ne bu bölümde ne de sonrasında.
 
 ### Karakutu Kayıtları: Yapay Zekâ ve Kaptan
 
@@ -513,6 +516,16 @@ Kayıtlar, Us dili çözdükçe sırayla açılır:
 > **Kaptan:** *"Biliyorum."*
 
 > Us dili tam çözdüğünde yapay zekânın adını da çevirir: kendi dillerinde **"Koruyan"** anlamına gelir.
+
+### Geminin Geldiği Yer
+
+Karakutunun seyir kayıtları, ana bilgisayardan bağımsız tutulmuştur. Us bu kayıtlardan geminin **rotasını geriye doğru** çıkarır
+ve geminin geldiği yeri bulur: **çok uzaktaki bir yıldız sisteminde bir gezegen.**
+
+- Mürettebatın **kim olduğu** ve halklarının **hâlâ yaşayıp yaşamadığı** bilinmez. Bilinen tek şey **yer**dir.
+- Bu gezegen, oyunun **nihai hedefi** olur: Kırlangıç oraya gidecektir.
+
+> *"Eve dönemediler. Belki biz onların yerine gidebiliriz. Ne bulacağımızı bilmiyorum... ama gitmek istiyorum."*
 
 ### Us ve Kahraman
 
@@ -563,6 +576,14 @@ Us için bu, oyunun en ağır anıdır: karşısında kendisinin **olabileceği*
 
 ---
 
+## Bölüm 8 ve Sonrası (Taslak): Yıldızlararası Yolculuk
+
+- **Nihai amaç:** Jüpiter'deki geminin geldiği uzak gezegene ulaşmak.
+- **Yol boyunca:** Başka yıldız sistemleri, gezegenler ve terk edilmiş gemiler. Her birinden Kırlangıç, kıyafet ve Us için **yeni geliştirmeler** alınır.
+- Mürettebatın kim olduğu ve halklarının hâlâ yaşayıp yaşamadığı **sona kadar muallakta** kalır.
+
+---
+
 ## Gerçek mi, Kurgu mu?
 
 | Gerçek bilim | Kurgu |
@@ -597,6 +618,7 @@ Us için bu, oyunun en ağır anıdır: karşısında kendisinin **olabileceği*
 - [x] Jüpiter, Güneş Sistemi'nin son bölümü; kaplama ile Güneş Sistemi dışına çıkılır.
 - [x] Yapay zekânın bağlantısı elle kesildi, ünitesi parçalanmaya çalışıldı ama tamamen yok edilemedi. İçinde bir şey kalıp kalmadığı **bilinmez**.
 - [x] Us, karakutudaki yapay zekâ–kaptan konuşmalarından yapay zekânın gelişme amacını anlamaya çalışır.
-- [ ] "Koruyan" ileride hikâyeye geri dönecek mi?
+- [x] Koruyan **uyanmaz**. Karakutudaki seyir kayıtlarından geminin geldiği uzak gezegen öğrenilir; bu gezegen oyunun nihai hedefidir.
+- [ ] Yıldızlararası yolculukta hangi sistemler ve gemiler olacak? (sonraki oturumlarda)
 - [ ] Güneş Sistemi'nden çıkınca ilk hedef neresi?
 - [x] Keşif aracını gönderen medeniyet **bilinmez**; bilinçli olarak muallakta bırakılır.
