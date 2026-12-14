@@ -1,4 +1,4 @@
-# Hikâye Taslağı: Garaj, Ay ve Mars (Bölüm 0–2)
+# Hikâye Taslağı (Bölüm 0–7)
 
 ## Bilimsel Zaman Çizelgesi
 
@@ -68,6 +68,21 @@ Ve felakete yol açan kristal artık Kırlangıç'ın enerji çekirdeğinde.
 > **Bilimsel not:** Mars'ın manyetik alanının sönmesi ve atmosferini kaybetmesi gerçektir.
 > Bir gezegenin manyetik alanını yapay olarak yeniden başlatmak bugün tamamen kurgudur; ancak bilim insanları
 > Mars'ı korumak için yapay manyetik kalkan fikirlerini ciddi olarak tartışmaktadır.
+
+---
+
+## Bölüm Haritası
+
+| Bölüm | Yer | Ad | Ana kazanım |
+|---|---|---|---|
+| 0 | Dünya | Uyanış | Us, kıyafet, yaşam destek, Kırlangıç |
+| 1 | Ay | Kristal | Kristal enerji çekirdeği → Mars'a gidiş |
+| 2 | Mars | Yeraltı Şehirleri | Veyari, Fısıldayan Küre, Radyasyon Örtüsü |
+| 3 | Venüs | Kızgın Kardeş | Atmosfer uçuşu, asit dayanımı |
+| 4 | Psyche (Asteroit Kuşağı) | Demir Kalp | Ağır Radyasyon Kalkanı, ilk sinyal |
+| 5 | Merkür | Güneşin Eşiği | Güneş enerjisi, Veyari'nin hatası |
+| 6 | Satürn, Uranüs, Neptün | Nabzın Peşinde | Rüzgâr Sabitleyici, sinyalin kaynağı |
+| 7 | Jüpiter | Uyuyan Gemi | Yıldızlararası kaplama → Güneş Sistemi'nden çıkış |
 
 ---
 
@@ -191,20 +206,194 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 
 ---
 
-## Gerçek mi, Kurgu mu?
+## Bölüm 3: Venüs — "Kızgın Kardeş"
 
-| Gerçek bilim | Kurgu |
+### Mekân
+
+| Gerçek koşul | Değer |
 |---|---|
-| Mars ~3,7–4,1 milyar yıl önce ılık ve ıslaktı | Mars'ta bir medeniyet vardı |
-| Mars manyetik alanını kaybetti, atmosferi güneş rüzgârıyla aşındı | Marslılar bu yüzden yeraltına indi |
-| Mars'ta lav tüpleri ve mağara girişleri var | İçlerinde şehirler var |
-| Mars'tan kopan göktaşları Dünya'ya ulaşıyor; içlerindeki gazla tanınıyorlar | Kristal, bir patlamayla savrulmuş Marslı teknolojisi |
-| Patlama ve çarpmalar minerallerde şok izi bırakır | Patlamanın kaynağı Marslılar |
-| Ay'ın kutuplarında sürekli gölgede kalan, buzlu kraterler var | Kristal orada saklı |
+| Yüzey sıcaklığı | ~460 °C (Güneş Sistemi'nin en sıcak yüzeyi) |
+| Yüzey basıncı | Dünya'nın ~90 katı |
+| Bulutlar | Sülfürik asit |
+| **50–55 km yükseklik** | ~1 bar basınç, 0–50 °C: Dünya dışında Güneş Sistemi'nin **en Dünya benzeri** yeri |
+
+### Senaryo
+
+Us, Fısıldayan Küre'yi çözmeye devam eder ve Veyari'nin komşu gezegeni yıllarca **izlediğini** öğrenir.
+Bilim insanlarına göre Venüs'te bir zamanlar okyanuslar olmuş olabilir; sera etkisi kontrolden çıkınca kaynayıp yok olmuştur.
+Veyari bunu bir uyarı olarak görmüştür.
+
+> *"Mars soğuyarak öldü. Venüs ısınarak. Gezegenler de ölüyormuş."*
+
+Oynanış açısından bu bölüm, Kırlangıç'a ilk kez **atmosferde uçmayı ve havada asılı kalmayı** öğretir.
+Bu yetenek Jüpiter için zorunludur.
+
+### Görevler
+
+| # | Görev | Ne yapılır | Kazanım |
+|---|---|---|---|
+| 3.1 | **Bulutların Üstünde** | Kırlangıç'ı atmosfer moduna geçir, 55 km'de havada asılı kal | Motor: atmosfer uçuşu |
+| 3.2 | **Asit Yağmuru** | Asit bulutlarından örnek topla, kıyafetin koruma katmanını geliştir | Koruma Katmanı: asit dayanımı |
+| 3.3 | **Kayıp Okyanus** | Yüzeye kısa bir iniş yap; sınırlı süre içinde eski kayalardan örnek al | Hikâye: Venüs'ün eski okyanus izleri |
+| 3.4 | **Küre'nin Uyarısı** | Garajda Küre'nin Venüs kayıtlarını çöz | Hikâye + Us Veri |
+
+> **3.3 için not:** Gerçekte Venüs yüzeyine inen Sovyet Venera sondaları en fazla ~2 saat dayanabildi.
+> Oyunda iniş süresi, kalkan ve koruma geliştirmelerine bağlı bir **geri sayım** ile sınırlıdır.
+
+### Bölüm 3 Nesneleri
+
+| Nesne | Köken | Nadirlik | Yuva | Etki |
+|---|---|---|---|---|
+| Sülfürik Asit Örneği | Doğal | Sıradan | — | Hammadde |
+| Karbondioksit Yoğuşturucu | Enkaz (Us yapımı) | Nadir | Yaşam Destek | Karbondioksitten oksijen üretir |
+| Bulut Kaldırma Hücresi | Doğal + sentez | Nadir | Motor | Atmosferde asılı kalmayı sağlar |
+| Tessera Kayası | Doğal | Nadir | Arşiv | Venüs'ün en eski kayası; eski okyanus izleri |
+
+> **Bilimsel not:** Venüs'ün sıcaklık, basınç ve bulut koşulları gerçektir. Venüs'te eskiden okyanus olabileceği
+> ciddi bir bilimsel hipotezdir. Karbondioksitten oksijen üretimi, Mars'ta MOXIE deneyiyle gerçekten yapıldı.
 
 ---
 
-## Bölüm 3: Jüpiter — "Uyuyan Gemi" (Güneş Sistemi'nin Son Bölümü)
+## Bölüm 4: Psyche — "Demir Kalp"
+
+### Mekân
+
+**Asteroit Kuşağı**, Mars ile Jüpiter arası. Hedef: **16 Psyche**, büyük bölümü metal olan ~220 km'lik bir asteroit.
+Bir zamanlar oluşmakta olan bir gezegenin **açıkta kalmış çekirdeği** olabileceği düşünülür. NASA'nın Psyche sondası şu an oraya yolda.
+
+### Senaryo
+
+Jüpiter'in radyasyonuna dayanacak bir kalkan için çok miktarda metal gerekir. Psyche bunun için en iyi yer.
+Ama bu kadar metal Us'a da bir fırsat sunar: kendini **on kat büyütebilir**.
+Us'un gelişme isteğinin karanlık tarafı burada ilk kez görünür.
+
+> *"Daha fazlası olabilirim. Ama sana yetecek kadarı... belki yeterlidir."*
+
+Bölümün sonunda Us çok zayıf, düzenli bir **sinyal** yakalar ama kaynağını bulamaz.
+
+### Görevler
+
+| # | Görev | Ne yapılır | Kazanım |
+|---|---|---|---|
+| 4.1 | **Kuşaktan Geçiş** | Asteroit Kuşağı'nda yol bul, Psyche'ye ulaş | Algılayıcı: menzil artışı |
+| 4.2 | **Metal Dünya** | Psyche'nin yüzeyinde demir-nikel damarlarını kes ve topla | Alet Kolu: metal kesme |
+| 4.3 | **Ağır Kalkan** | Mars'taki Radyasyon Örtüsü ile Psyche metalini sentezle | Kalkan: **Ağır Radyasyon Kalkanı** (Jüpiter için şart) |
+| 4.4 | **Us'un Seçimi** | Us işlemcisini büyütmek ister; kahramanla konuşma sahnesi | Hikâye: Us'un ilk sınırı |
+| 4.5 | **Nabız** | Zayıf, düzenli bir sinyal yakala; kaynağını bulmaya çalış | Hikâye: Bölüm 6'ya kanca |
+
+> **4.1 için not:** Filmlerin aksine asteroit kuşağı çok seyrektir; asteroitler arasında ortalama yüz binlerce km vardır.
+> > *"Filmlerdeki gibi değil. Burada çarpışmak için gerçekten çok uğraşmak lazım."*
+
+> **4.5 için not:** Sinyalin yönü belirsizdir, çünkü **Jüpiter'in kendi doğal radyo gürültüsü** (Güneş Sistemi'nin en güçlü gezegen
+> radyo kaynağı) sinyali bastırır. Us kaynağı bulmak için **çok uzak noktalardan ölçüm** yapması gerektiğini hesaplar.
+> > *"Düzenli bir nabız. Doğal değil. Veyari'ye de benzemiyor. Nerede olduğunu bulmak için daha uzağa gitmeliyiz."*
+
+### Bölüm 4 Nesneleri
+
+| Nesne | Köken | Nadirlik | Yuva | Etki |
+|---|---|---|---|---|
+| Demir-Nikel Külçesi | Doğal | Sıradan | — | Hammadde: bol Metal |
+| Platin Damarı | Doğal | Nadir | Enerji Çekirdeği | Enerji iletim kaybını azaltır |
+| Ağır Radyasyon Kalkanı | Sentez | Efsane | Kalkan | Jüpiter radyasyonuna dayanım |
+| Gezegen Çekirdeği Parçası | Doğal | Efsane | Gövde | Dayanıklılık +%30 |
+
+---
+
+## Bölüm 5: Merkür — "Güneşin Eşiği"
+
+### Mekân
+
+| Gerçek koşul | Değer |
+|---|---|
+| Gündüz sıcaklığı | ~430 °C |
+| Gece sıcaklığı | ~-180 °C |
+| Bir gün (gündoğumundan gündoğumuna) | ~176 Dünya günü |
+| Kutup kraterleri | Güneş görmeyen gölgelerde **su buzu** (MESSENGER sondası doğruladı) |
+| Manyetik alan | Küçük olmasına rağmen **kendi manyetik alanı var** |
+
+### Senaryo
+
+Fısıldayan Küre'nin çözümü ilerledikçe Us, Veyari'nin **manyetik alan motorunun** şemalarına ulaşır. Ama bir şey eksiktir.
+Merkür, Mars'tan bile küçük olduğu hâlde manyetik alanını hâlâ korur. Us bunun **nedenini** anlamak ister.
+
+Merkür'ün olağanüstü büyük demir çekirdeğini ölçen Us, Veyari'nin **hatasını** bulur:
+Mars'ın çekirdeği zaten soğumuştu; Veyari onu dışarıdan, kristal enerjisiyle **bir anda** yeniden ateşlemeye çalıştı.
+
+> *"Hata yapmışlar. Çok hızlı istediler. Bir gezegenin kalbi bir anda çalıştırılmaz."*
+
+Bu, Us için de bir derstir: **gelişmek zaman ister.**
+
+### Görevler
+
+| # | Görev | Ne yapılır | Kazanım |
+|---|---|---|---|
+| 5.1 | **Terminatör Hattı** | Gece ile gündüzün sınırında ilerle; ne yakan güneşe ne donduran geceye yakalan | Koruma Katmanı: ısı yalıtımı |
+| 5.2 | **Gölgedeki Buz** | Kutup kraterinden buz topla | Yaşam Destek: su ve oksijen |
+| 5.3 | **Güneş Toplayıcı** | Güneş'e en yakın noktada dev bir enerji toplayıcı kur | Enerji Çekirdeği: güneş enerjisi |
+| 5.4 | **Veyari'nin Hatası** | Merkür'ün manyetik alanını ölç, Küre'deki şemalarla karşılaştır | Hikâye + **Us Seviye atlaması** |
+
+### Bölüm 5 Nesneleri
+
+| Nesne | Köken | Nadirlik | Yuva | Etki |
+|---|---|---|---|---|
+| Kutup Buzu | Doğal | Sıradan | — | Hammadde: su, oksijen |
+| Güneşte Pişmiş Cam | Doğal | Nadir | Koruma Katmanı | Aşırı sıcak/soğuk yalıtımı |
+| Güneş Rüzgârı Toplayıcı | Sentez | Efsane | Enerji Çekirdeği | Enerji +8 |
+| Manyetik Ölçüm Verisi | — | Eşsiz | Arşiv | Veyari'nin hatasını açıklar |
+
+> **Bilimsel not:** Merkür'ün sıcaklıkları, uzun günü, kutup buzları, manyetik alanı ve dev demir çekirdeği gerçektir.
+> Mars'ın manyetik alanını, çekirdeği soğuduğu için kaybettiği düşünülür.
+
+---
+
+## Bölüm 6: Dış Gezegenler — "Nabzın Peşinde"
+
+### Mekân
+
+Güneş Sistemi'nin dış bölgesi: **Satürn** (Titan, Enceladus ve halkalar), **Uranüs** ve **Neptün**.
+
+### Senaryo
+
+Psyche'de yakalanan sinyalin kaynağı bulunamamıştır. Us bir çözüm hesaplar: Birbirinden çok uzak **üç noktaya**
+dinleme istasyonu kurup sinyalin geliş zamanlarını karşılaştırmak (**üçgenleme**).
+Kahraman ve Us, dış gezegenleri dolaşarak üç istasyonu kurar.
+
+Bu yolculuk aynı zamanda Jüpiter için son hazırlıktır: Neptün'ün rüzgârları, Jüpiter'inkinden bile hızlıdır.
+
+**Bölüm sonu:** Üç istasyon kurulur, ölçüm yapılır. Sinyalin kaynağı ortaya çıkar: **Jüpiter.**
+
+> *"Baştan beri oradaymış. Yanından geçip gittik. Jüpiter'in gürültüsü onu bizden saklamış."*
+
+### Görevler
+
+| # | Görev | Yer | Ne yapılır | Kazanım |
+|---|---|---|---|---|
+| 6.1 | **Buz Halkaları** | Satürn | Halkaların içinde 1. dinleme istasyonunu kur | İstasyon 1 |
+| 6.2 | **Metan Gölleri** | Titan | Yoğun atmosferde in; metan göllerinin kıyısında yürü, organik madde topla | Hammadde: Tolin |
+| 6.3 | **Gayzerler** | Enceladus | Buz kabuğundan fışkıran su gayzerlerinden örnek al | Yaşam Destek: su |
+| 6.4 | **Yan Yatmış Dev** | Uranüs | Güneş Sistemi'nin en soğuk atmosferinde 2. istasyonu kur | İstasyon 2 |
+| 6.5 | **Elmas Yağmuru** | Neptün | Saatte ~2.000 km'lik rüzgârda Kırlangıç'ı sabitle; 3. istasyonu kur; derinlerden elmas topla | İstasyon 3 + **Rüzgâr Sabitleyici** (Jüpiter için şart) |
+| 6.6 | **Üçgenleme** | Garaj | Üç istasyonun verisini birleştir, sinyalin kaynağını bul | Hikâye: hedef Jüpiter |
+
+### Bölüm 6 Nesneleri
+
+| Nesne | Köken | Nadirlik | Yuva | Etki |
+|---|---|---|---|---|
+| Halka Buzu | Doğal | Sıradan | — | Hammadde: su |
+| Tolin | Doğal | Nadir | — | Hammadde: organik madde (sentez için) |
+| Gayzer Suyu | Doğal | Nadir | Yaşam Destek | Oksijen ve su üretimi +%25 |
+| Neptün Elması | Doğal | Efsane | Gövde | Basınca karşı olağanüstü dayanıklılık |
+| Rüzgâr Sabitleyici | Sentez | Efsane | Motor | Aşırı rüzgârda sabit kalma (Jüpiter için şart) |
+| Dinleme İstasyonu | Us yapımı | Nadir | — | Üçgenleme için kurulur |
+
+> **Bilimsel not:** Satürn'ün halkaları büyük ölçüde su buzudur. Titan'da metan gölleri, Enceladus'ta su gayzerleri
+> ve yeraltı okyanusu vardır. Uranüs 98° yan yatmıştır ve en soğuk gezegen atmosferine sahiptir (~-224 °C).
+> Neptün'de Güneş Sistemi'nin en hızlı rüzgârları eser. Uranüs ve Neptün'ün derinlerinde **elmas yağmuru**
+> olabileceği, laboratuvar deneyleriyle desteklenen bir hipotezdir. Sinyal kaynağını üçgenleme, gerçek bir yöntemdir.
+
+---
+
+## Bölüm 7: Jüpiter — "Uyuyan Gemi" (Güneş Sistemi'nin Son Bölümü)
 
 Güneş Sistemi'nde Veyari dışında **başka medeniyet yok**. Ama Güneş Sistemi'nin **dışından** gelen bir ziyaretçi var.
 
@@ -225,9 +414,12 @@ Güneş Sistemi'nde Veyari dışında **başka medeniyet yok**. Ama Güneş Sist
 ### Akış
 
 1. **Hazırlık:** Jüpiter'in radyasyonu ve rüzgârı, Kırlangıç'ın ve kıyafetin mevcut haliyle aşılamaz.
-   Mars'ta bulunan **Radyasyon Örtüsü Parçası** ve kristal teknolojisi entegre edilmeden bu bölüme girilemez.
-   > *"Şu anki kalkanla Jüpiter'de 4 dakika dayanırız. Önce Veyari'nin örtüsünü çözmem lazım."*
-2. **Sinyal:** Us, bulutların arasında sabit duran, rüzgârla hiç sürüklenmeyen bir cisim fark eder.
+   Önceki bölümlerin üç geliştirmesi olmadan bu bölüme girilemez:
+   - **Atmosfer uçuşu** (Bölüm 3, Venüs)
+   - **Ağır Radyasyon Kalkanı** (Bölüm 4, Psyche)
+   - **Rüzgâr Sabitleyici** (Bölüm 6, Neptün)
+   > *"Venüs bize uçmayı, Psyche dayanmayı, Neptün durmayı öğretti. Artık hazırız."*
+2. **Sinyalin kaynağı:** Us, bulutların arasında sabit duran, rüzgârla hiç sürüklenmeyen bir cisim fark eder.
    > *"Saatte 500 kilometrelik rüzgârın ortasında... kıpırdamıyor. Bu imkânsız."*
 3. **Keşif Aracı:** Yakınlaşınca ortaya pürüzsüz, kusursuz bir gemi çıkar. Veyari'ye benzemeyen, tamamen yabancı bir tasarım.
    - **Uyku modunda:** Sistemleri en düşük enerjide, sessiz.
@@ -281,7 +473,7 @@ Us için bu, oyunun en ağır anıdır: karşısında kendisinin **olabileceği*
   >
   > Us: *"Biliyorum. Ama yine de bil."*
 
-### Bölüm 3 Nesneleri
+### Bölüm 7 Nesneleri
 
 | Nesne | Köken | Nadirlik | Yuva | Etki |
 |---|---|---|---|---|
@@ -294,6 +486,19 @@ Us için bu, oyunun en ağır anıdır: karşısında kendisinin **olabileceği*
 > **Bilimsel not:** Jüpiter'in sıcaklık, rüzgâr, radyasyon ve Büyük Kırmızı Leke bilgileri gerçektir.
 > Kozmik ışınların malzemelerde izotop izi bırakması gerçektir; uzay kayalarının yaşı bu yöntemle ölçülür.
 > Atmosferde sabit duran ve hiç aşınmayan bir gemi kurgudur.
+
+---
+
+## Gerçek mi, Kurgu mu?
+
+| Gerçek bilim | Kurgu |
+|---|---|
+| Mars ~3,7–4,1 milyar yıl önce ılık ve ıslaktı | Mars'ta bir medeniyet vardı |
+| Mars manyetik alanını kaybetti, atmosferi güneş rüzgârıyla aşındı | Marslılar bu yüzden yeraltına indi |
+| Mars'ta lav tüpleri ve mağara girişleri var | İçlerinde şehirler var |
+| Mars'tan kopan göktaşları Dünya'ya ulaşıyor; içlerindeki gazla tanınıyorlar | Kristal, bir patlamayla savrulmuş Marslı teknolojisi |
+| Patlama ve çarpmalar minerallerde şok izi bırakır | Patlamanın kaynağı Marslılar |
+| Ay'ın kutuplarında sürekli gölgede kalan, buzlu kraterler var | Kristal orada saklı |
 
 ---
 
