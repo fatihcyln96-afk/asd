@@ -136,6 +136,7 @@ Her nesnenin bir **sağlamlık %**'si vardır. Hasarlı nesne de takılabilir; s
 | Eski Sonda Gözü | Enkaz | Nadir | Algılayıcı | Menzil +%25 | -2 |
 | Sıkıştırılmış Oksijen Tankı | Enkaz | Sıradan | Oksijen Ünitesi | Süre +60 sn | 0 |
 | Kristal Kalkan Çekirdeği | Uzaylı | Efsane | Kalkan | Koruma +%40, radyasyonu yansıtır | -6 |
+| Uyuyan Gemi Kaplaması | Uzaylı | Eşsiz | Gövde | Radyasyon, basınç, sıcaklık, rüzgâra neredeyse tam dayanıklılık | -4 |
 | Fısıldayan Küre | Uzaylı | Eşsiz | Arşiv (takılmaz) | Veyari kayıt bilgisayarı: hikâye ve dil çözme | 0 |
 | Canlı Gövde Dokusu | Uzaylı | Efsane | Gövde | Kendini zamanla onarır | -2 |
 | Yıldız Tozu Kristali | Doğal | Nadir | Enerji Çekirdeği | Enerji +6 | +6 |

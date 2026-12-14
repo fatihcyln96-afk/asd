@@ -26,7 +26,7 @@ jeologların **Noachian** dediği çağa denk gelir.
 
 ## Kahraman
 
-- **Kim:** Yalnız, kimsesiz bir **mühendis**.
+- **Kim:** Yalnız, kimsesiz bir **mühendis**. Erkek, **30'larının sonunda**. (Adı daha sonra seçilecek.)
 - **Parası:** Projelerini **ailesinden kalan parayla** finanse ediyor.
 - **Dünya ile ilişkisi:** Yaptıklarını herkesten **gizli** tutuyor. Dünya'daki insanlar ve hükümetler hikâyeye **dahil değil**, karışmıyorlar.
 - **Us ile ilişkisi:** Us onun yaptığı ilk ve tek "arkadaş". Kahramanın yalnızlığı, Us ile kurduğu bağı oyunun duygusal merkezi yapar.
@@ -204,13 +204,55 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 
 ---
 
-## Sonraki Bölümler (Taslak): Yıldızlararası Keşif Aracı
+## Bölüm 3: Jüpiter — "Uyuyan Gemi"
 
-- Güneş Sistemi'nde Veyari dışında **başka medeniyet yok**.
-- Mars'tan sonra kahraman ve Us, **başka bir gezegende** Güneş Sistemi'nin **dışından** gelmiş bir **keşif aracı** bulur.
-- Bu, Veyari'den tamamen farklı, ikinci bir medeniyetin ilk izidir ve hikâyeyi yıldızlararası boyuta taşır.
+Güneş Sistemi'nde Veyari dışında **başka medeniyet yok**. Ama Güneş Sistemi'nin **dışından** gelen bir ziyaretçi var.
 
-> *"Bu araç Veyari'ye ait değil. Bu... çok daha uzaktan geldi."*
+### Mekân
+
+**Jüpiter'in atmosferi**, basıncın Dünya'nın deniz seviyesine yakın olduğu katman (~1 bar).
+
+| Gerçek koşul | Değer |
+|---|---|
+| Sıcaklık | ~ -110 °C |
+| Rüzgâr | Saatte 500 km'yi aşan kuşaklar |
+| Radyasyon | Güneş Sistemi'nin en güçlü radyasyon kuşakları |
+| Fırtınalar | Büyük Kırmızı Leke: Dünya'dan büyük, yüzyıllardır süren bir fırtına |
+
+> **Neden Jüpiter?** Güneş Sistemi'nin en zorlu ortamı. Bir geminin burada 500 bin yıl **hasarsız** kalması,
+> onu yapanların ne kadar ileri olduğunu en iyi bu gösterir.
+
+### Akış
+
+1. **Hazırlık:** Jüpiter'in radyasyonu ve rüzgârı, Kırlangıç'ın ve kıyafetin mevcut haliyle aşılamaz.
+   Mars'ta bulunan **Radyasyon Örtüsü Parçası** ve kristal teknolojisi entegre edilmeden bu bölüme girilemez.
+   > *"Şu anki kalkanla Jüpiter'de 4 dakika dayanırız. Önce Veyari'nin örtüsünü çözmem lazım."*
+2. **Sinyal:** Us, bulutların arasında sabit duran, rüzgârla hiç sürüklenmeyen bir cisim fark eder.
+   > *"Saatte 500 kilometrelik rüzgârın ortasında... kıpırdamıyor. Bu imkânsız."*
+3. **Keşif Aracı:** Yakınlaşınca ortaya pürüzsüz, kusursuz bir gemi çıkar. Veyari'ye benzemeyen, tamamen yabancı bir tasarım.
+   - **Uyku modunda:** Sistemleri en düşük enerjide, sessiz.
+   - **Kendini sabitlemiş:** Atmosferde hareketsiz asılı duruyor; rüzgâr, fırtına ve radyasyon onu etkilemiyor.
+   - **Hasarsız:** Yüzeyinde tek bir çizik, aşınma ya da yanık yok.
+   > *"Bu araç Veyari'ye ait değil. Bu... çok daha uzaktan geldi."*
+4. **Yaş:** Us, kaplamanın en dış katmanında biriken izotopları ölçer (kozmik ışınlar ve Jüpiter'in radyasyonu,
+   malzemeye zarar vermese bile atomik düzeyde iz bırakır). Sonuç: araç **~500 bin yıldır** burada.
+   > *"Beş yüz bin yıl. İnsanlık daha ateşi yeni kullanırken bu gemi burada uyuyordu."*
+5. **Kaplama:** Us, kaplamadan küçük bir örnek alır ve garajda analiz eder.
+   Bu malzeme, Kırlangıç'ın gövdesine entegre edilebilir — oyunun **en büyük geliştirmelerinden biri**.
+6. **Bölüm sonu:** Neden burada? Neden uyuyor? (Bkz. açık sorular.)
+
+### Bölüm 3 Nesneleri
+
+| Nesne | Köken | Nadirlik | Yuva | Etki |
+|---|---|---|---|---|
+| **Uyuyan Gemi Kaplaması** | Uzaylı (yıldızlararası) | Eşsiz | Gövde | Radyasyon, basınç, sıcaklık ve rüzgâra karşı neredeyse tam dayanıklılık. Kırlangıç'ın zorlu ortamlara girmesini sağlar |
+| Metan Buz Kristali | Doğal | Sıradan | — | Hammadde: Enerji Özü |
+| Amonyak Bulutu Örneği | Doğal | Sıradan | — | Hammadde |
+| Fırtına Elektriği Hücresi | Doğal | Nadir | Enerji Çekirdeği | Jüpiter yıldırımlarından enerji depolama |
+
+> **Bilimsel not:** Jüpiter'in sıcaklık, rüzgâr, radyasyon ve Büyük Kırmızı Leke bilgileri gerçektir.
+> Kozmik ışınların malzemelerde izotop izi bırakması gerçektir; uzay kayalarının yaşı bu yöntemle ölçülür.
+> Atmosferde sabit duran ve hiç aşınmayan bir gemi kurgudur.
 
 ---
 
@@ -219,7 +261,8 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 - [x] Oyun **günümüzde** geçiyor; Dünya'daki garajda başlıyor.
 - [x] Kahraman: ailesinden kalan parayla projelerini finanse eden, yalnız ve kimsesiz bir mühendis.
 - [x] Dünya'daki insanlar habersiz; hikâyeye dahil değiller.
-- [ ] Kahramanın adı, yaşı, cinsiyeti (veya oyuncu mu seçecek?)
+- [x] Kahraman erkek, 30'larının sonunda.
+- [ ] Kahramanın adı (sonra seçilecek)
 - [x] Kristal Mars'tan **bir patlamayla** savrulup Ay'a ulaştı.
 - [x] Marslı medeniyet **tamamen yok oldu**.
 - [x] Patlamanın sebebi: Marslıların manyetik alanı kristal enerjisiyle yeniden başlatma deneyi kontrolden çıktı.
@@ -227,5 +270,8 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 - [x] Dünya'daki yaşamla **bağlantı yok**.
 - [x] Marslıların adı: **Veyari**; gezegenleri: **Ruun**.
 - [x] Fısıldayan Küre: Veyari'nin kayıt bilgisayarı; hikâyeyi ve dili çözmek için kullanılır.
-- [ ] Yıldızlararası keşif aracı hangi gezegende bulunuyor?
+- [x] Keşif aracı: bir gaz devinin (Jüpiter) atmosferinde, uyku modunda, kendini sabitlemiş, ~500 bin yıldır hasarsız.
+- [x] Kaplaması Kırlangıç'a entegre edilebilir.
+- [ ] Gemi **neden** uyku modunda ve neden orada? (karar verilecek)
+- [ ] Gemiye içeri girilebilecek mi? Uyanacak mı?
 - [ ] Keşif aracını gönderen medeniyet kim? Hâlâ yaşıyorlar mı?
