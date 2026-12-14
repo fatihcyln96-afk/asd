@@ -47,6 +47,26 @@ Kırlangıç'ın içinde Us'un "atölyesi". Toplanan tüm nesneler burada bekler
 - **Entegrasyon Kuyruğu:** Yolu bulunmuş nesneler sıraya girer. Oyuncu sırayı değiştirebilir.
 - **Hammadde Deposu:** Parçalanan nesnelerden gelen malzemeler.
 - **Gemi / Kıyafet Görünümü:** Takılı parçalar ve boş yuvalar.
+- **Arşiv:** Fısıldayan Küre gibi gemiye takılmayan, çözümlenen özel nesnelerin yeri.
+
+### Zaman
+
+Analiz ve entegrasyon süreleri **oyun içi zamanla** işler: ekranda saatler ve dakikalar geçer.
+Oyuncu oynarken süre ilerler; oyun kapalıyken durur.
+
+| Nesne | Örnek analiz süresi (oyun içi) |
+|---|---|
+| Sıradan enkaz | 10–30 dakika |
+| Nadir | 1–3 saat |
+| Efsane | 4–8 saat |
+| Uzaylı | 6–24 saat (Us seviyesine göre kısalır) |
+
+### Kapasite
+
+Garajın **sınırlı** sayıda yeri vardır. Oyuncu neyi saklayacağını seçmek zorundadır.
+
+- **Garaj** yuvası geliştirildikçe kapasite artar.
+- Yeni teknoloji geldikçe **eski teknoloji atılabilir**: parçalanarak hammaddeye çevrilir ya da tamamen atılır.
 
 Us, kahraman görevdeyken bile garajda çalışmaya devam eder (kıyafet üzerinden bağlı).
 
@@ -116,7 +136,7 @@ Her nesnenin bir **sağlamlık %**'si vardır. Hasarlı nesne de takılabilir; s
 | Eski Sonda Gözü | Enkaz | Nadir | Algılayıcı | Menzil +%25 | -2 |
 | Sıkıştırılmış Oksijen Tankı | Enkaz | Sıradan | Oksijen Ünitesi | Süre +60 sn | 0 |
 | Kristal Kalkan Çekirdeği | Uzaylı | Efsane | Kalkan | Koruma +%40, radyasyonu yansıtır | -6 |
-| Fısıldayan Küre | Uzaylı | Eşsiz | ? | Çözümlenince ortaya çıkar | ? |
+| Fısıldayan Küre | Uzaylı | Eşsiz | Arşiv (takılmaz) | Veyari kayıt bilgisayarı: hikâye ve dil çözme | 0 |
 | Canlı Gövde Dokusu | Uzaylı | Efsane | Gövde | Kendini zamanla onarır | -2 |
 | Yıldız Tozu Kristali | Doğal | Nadir | Enerji Çekirdeği | Enerji +6 | +6 |
 | Bulutsu Gazı | Doğal | Sıradan | — | Hammadde: Enerji Özü | — |
@@ -159,7 +179,8 @@ Böylece oyuncu **her şeyi aynı anda takamaz, seçim yapar.** Sökülen parça
 |---|---|
 | **Tak** | Nesne yuvaya takılır, eski parça garaja döner |
 | **Parçala** | Hammadde kazanılır (Metal, Kristal, Enerji Özü, Uzaylı Doku) |
-| **Beklet** | Garajda kalır, sonra karar verilir |
+| **Beklet** | Garajda kalır, sonra karar verilir (yer kaplar) |
+| **At** | Nesne tamamen atılır, garajda yer açılır |
 | **Sentezle** | (Us Seviye 4+) İki nesne birleştirilip yeni nesne üretilir |
 
 ---
@@ -222,11 +243,12 @@ Us, her taramadan, analizden, entegrasyondan ve parçalamadan **Veri** kazanır.
 - [x] **Başarısız entegrasyon yok.** Sadece süre / hammadde / Us seviyesi gereksinimi var.
 - [x] **Savaş ve silah sistemi yok.** Tehlikeler çevreseldir.
 - [x] Özel nesnelerin kaynağı: **uzaylı medeniyetler** ve **doğal oluşan maddeler**.
+- [x] Güneş Sistemi'nde tek medeniyet **Veyari** (Marslılar); sonra yıldızlararası bir keşif aracı bulunur.
+- [x] Süreler **oyun içi zamanla** (saat/dakika) işler.
+- [x] Garaj kapasitesi **sınırlı**; geliştirilebilir, eski teknoloji atılabilir.
+- [x] Fısıldayan Küre: Veyari'nin kayıt bilgisayarı, hikâye ve dil çözme aracı.
 
 ## 11. Açık Sorular
 
-- [ ] Uzaylı medeniyetler kim? Kaç tane? Hâlâ yaşıyorlar mı, yoksa kayıp mı?
-- [ ] Analiz süresi gerçek zamanlı mı, oyun içi zaman mı?
-- [ ] Garajın kapasitesi sınırlı mı?
-- [ ] Fısıldayan Küre ve diğer eşsiz nesneler ana hikâyeye nasıl bağlanıyor?
+- [ ] Garajın başlangıç kapasitesi kaç nesne olsun?
 - [x] Us'un "gelişme isteği" Marslıların hikâyesiyle aynalanır (bkz. `hikaye.md`).

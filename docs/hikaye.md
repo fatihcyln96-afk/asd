@@ -16,11 +16,32 @@ jeologların **Noachian** dediği çağa denk gelir.
 | Bugün | Mars soğuk, kuru, ince atmosferli | Kalıntılar kayaların altında bekler |
 | **Günümüz** | İnsanlık henüz Ay'da kalıcı üs kurmadı, Mars'a insan gitmedi | Kahraman garajında Us'u yapar. Birlikte Kırlangıç'ı inşa edip Ay'a ilk kez giderler |
 
-> **Neden 3,7 milyar yıl?** Mars'ın Dünya'ya benzediği son dönem bu. Aynı zamanda Dünya'da yaşamın
-> başladığı döneme denk geliyor — bu tesadüf, ileride hikâyede büyük bir soru işareti olabilir.
+> **Neden 3,7 milyar yıl?** Mars'ın Dünya'ya benzediği son dönem bu.
+> (Aynı döneme Dünya'daki ilk yaşam izleri de denk gelir; ancak hikâyede iki olay arasında **bağlantı yoktur**.)
 
 > **Kristal bu kadar zaman nasıl sağlam kaldı?** Ay'da hava, su ve rüzgâr yoktur; aşınma neredeyse sıfırdır.
 > Gölgede kalan bir kraterin dibinde, toz katmanlarının altında milyarlarca yıl korunabilir.
+
+---
+
+## Kahraman
+
+- **Kim:** Yalnız, kimsesiz bir **mühendis**.
+- **Parası:** Projelerini **ailesinden kalan parayla** finanse ediyor.
+- **Dünya ile ilişkisi:** Yaptıklarını herkesten **gizli** tutuyor. Dünya'daki insanlar ve hükümetler hikâyeye **dahil değil**, karışmıyorlar.
+- **Us ile ilişkisi:** Us onun yaptığı ilk ve tek "arkadaş". Kahramanın yalnızlığı, Us ile kurduğu bağı oyunun duygusal merkezi yapar.
+
+> *"Seni yaparken bir yardımcı istiyordum. Bir arkadaş bulacağımı bilmiyordum."*
+
+---
+
+## Marslılar: Veyari
+
+- **Kendi dillerindeki adları:** **Veyari** (okunuşu: *Ve-ya-ri*) — "ışığı taşıyanlar". Kristal teknolojilerine gönderme.
+- **Gezegenlerinin adı:** **Ruun** — Mars'ın Veyari dilindeki adı.
+- **Nasıl öğrenilir:** Us, Fısıldayan Küre'yi çözmeye başladığında ilk anlaşılan kelimeler bunlardır.
+  > *"Kendilerine Veyari diyorlar. Gezegenlerine de Ruun. Mars... onların evi Ruun'du."*
+- Güneş Sistemi'ndeki **tek** uzaylı medeniyet Veyari'dir.
 
 ---
 
@@ -155,6 +176,18 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 | Kurumuş Göl Tuzu | Doğal | Hammadde, eski Mars suyunun izleri |
 | Lav Tüpü Bazaltı | Doğal | Gövde onarım hammaddesi |
 | Marslı Yazıt Tableti | Uzaylı | Us Seviye 5'te (Çözümleme) okunabilir. Hikâye ipucu |
+| **Fısıldayan Küre** | Uzaylı (Eşsiz) | Veyari'nin **kayıt bilgisayarı**. Hikâyeyi öğrenmek ve Veyari dilini çözmek için kullanılır |
+
+### Fısıldayan Küre
+
+Şehrin en derindeki arşiv odasında bulunur. Dokunulduğunda belli belirsiz bir fısıltı yayar.
+
+- **Ne işe yarar:** Veyari'nin **kayıt bilgisayarı**. Tarihleri, bilimleri ve son günleri burada kayıtlı.
+- **Dil çözme:** Us, Küre'deki kayıtları sözlük gibi kullanarak **Veyari dilini** adım adım çözer. Çözülen her parça yeni yazıtların, tabletlerin ve kapıların okunmasını sağlar.
+- **Hikâye:** Çözüldükçe Veyari'nin yükselişi, yeraltına inişi ve Büyük Patlama'ya giden son günleri parça parça dinlenir.
+- **Gemiye takılmaz:** Garajda özel bir yerde durur; Us onu zamanla çözer.
+
+> *"Bu bir bilgisayar. Bir arşiv. Tüm hikâyeleri burada... ve bana kendi dillerini öğretiyor."*
 
 ---
 
@@ -168,18 +201,31 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 | Mars'tan kopan göktaşları Dünya'ya ulaşıyor; içlerindeki gazla tanınıyorlar | Kristal, bir patlamayla savrulmuş Marslı teknolojisi |
 | Patlama ve çarpmalar minerallerde şok izi bırakır | Patlamanın kaynağı Marslılar |
 | Ay'ın kutuplarında sürekli gölgede kalan, buzlu kraterler var | Kristal orada saklı |
-| Dünya'da yaşam ~3,7 milyar yıl önce başladı | İkisi arasında bir bağ var mı? (açık soru) |
+
+---
+
+## Sonraki Bölümler (Taslak): Yıldızlararası Keşif Aracı
+
+- Güneş Sistemi'nde Veyari dışında **başka medeniyet yok**.
+- Mars'tan sonra kahraman ve Us, **başka bir gezegende** Güneş Sistemi'nin **dışından** gelmiş bir **keşif aracı** bulur.
+- Bu, Veyari'den tamamen farklı, ikinci bir medeniyetin ilk izidir ve hikâyeyi yıldızlararası boyuta taşır.
+
+> *"Bu araç Veyari'ye ait değil. Bu... çok daha uzaktan geldi."*
 
 ---
 
 ## Açık Sorular
 
 - [x] Oyun **günümüzde** geçiyor; Dünya'daki garajda başlıyor.
-- [ ] Kahramanın kimliği: adı, mesleği, neden uzaya gitmek istiyor?
-- [ ] Dünya'daki insanlar ve hükümetler kahramanın yaptıklarından haberdar olacak mı?
+- [x] Kahraman: ailesinden kalan parayla projelerini finanse eden, yalnız ve kimsesiz bir mühendis.
+- [x] Dünya'daki insanlar habersiz; hikâyeye dahil değiller.
+- [ ] Kahramanın adı, yaşı, cinsiyeti (veya oyuncu mu seçecek?)
 - [x] Kristal Mars'tan **bir patlamayla** savrulup Ay'a ulaştı.
 - [x] Marslı medeniyet **tamamen yok oldu**.
 - [x] Patlamanın sebebi: Marslıların manyetik alanı kristal enerjisiyle yeniden başlatma deneyi kontrolden çıktı.
 - [x] Us'un gelişme isteği, Marslıların hikâyesiyle aynalanır (bkz. "Tema: Ayna").
-- [ ] Dünya'daki yaşamın başlangıcıyla bağlantı kurulacak mı?
-- [ ] Marslıların kendi dillerindeki adı ne? (Us yazıtları çözünce öğrenilebilir)
+- [x] Dünya'daki yaşamla **bağlantı yok**.
+- [x] Marslıların adı: **Veyari**; gezegenleri: **Ruun**.
+- [x] Fısıldayan Küre: Veyari'nin kayıt bilgisayarı; hikâyeyi ve dili çözmek için kullanılır.
+- [ ] Yıldızlararası keşif aracı hangi gezegende bulunuyor?
+- [ ] Keşif aracını gönderen medeniyet kim? Hâlâ yaşıyorlar mı?
