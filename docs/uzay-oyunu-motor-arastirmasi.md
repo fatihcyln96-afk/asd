@@ -17,7 +17,7 @@
 **Rust planı ne olacak:** Rust tamamen bırakılmıyor. Motordan bağımsız simülasyon çekirdeği (yörüngeler, zaman hızlandırma, koordinat dönüşümleri) Rust'ta yazılıp test edilir ve Unreal'e bir C++ eklentisi üzerinden bağlanır. Bu, Rust planındaki "FFI ile yavaş/kritik modül" senaryosuna (Bölüm 4) uyuyor.
 
 **Alternatifler:**
-- **Bevy** (tamamen Rust): Görsel kalite Unreal'in gerisinde, ama Rust planına tam uyuyor. Görsellik yerine fizik öncelikli olsaydı önerimiz bu olurdu.
+- **Bevy** (tamamen Rust): Görsel kalite Unreal'in gerisinde, ama Rust planına tam uyuyor. Görsellik yerine fizik öncelikli olsaydı önerimiz bu olurdu. Bevy ile görselliği nasıl yükseltebileceğimiz [Bölüm 5](#5-bevy-ile-görsel-gerçekçilik-planı)'te.
 - **Godot 4**: Daha hafif ve ücretsiz, ama görsel tavanı Unreal'den belirgin şekilde düşük.
 
 Asıl önemli nokta şu: bir uzay oyununu gerçekçi yapan şey, motordan çok üç teknik sorunun nasıl çözüldüğüdür:
@@ -124,9 +124,90 @@ Bu katmanın motordan ayrı olması, motor değiştirmeyi de ucuzlatır.
 3. **Rust köprüsü denemesi (paralel, 1 hafta):** `orbit-core` crate'inin iskeleti (Kepler yörüngesi + zaman hızlandırma), `cbindgen` ile C başlığı, Unreal eklentisinden çağrı. Ölçüt: gemi yörüngesinin Rust'ta hesaplanıp Unreal'de çizilmesi.
 4. **Karar:** Prototip sonuçlarına göre Unreal'de devam mı, yoksa Bevy'ye mi dönülecek.
 
+## 5. Bevy ile Görsel Gerçekçilik Planı
+
+Bu bölüm "Unreal yerine tamamen Rust ile kalırsak görselliği nasıl yaparız?" sorusunun cevabı. Kısaca: **mümkün, ama hazır gelmeyen parçaları (küresel gezegen arazisi, gezegen ölçeğinde bulutlar) kendimiz yazacağız.**
+
+### 5.1 Sürüm seçimi
+
+Görsel eklentilerin desteklediği ortak sürüm şu an **Bevy 0.18**:
+
+| Crate | Bevy 0.18 için sürüm |
+|---|---|
+| `big_space` | 0.12 |
+| `avian3d` | 0.5–0.6 |
+| `bevy-volumetric-clouds` | 0.2 |
+
+Bevy 0.20'deki Solari iyileştirmeleri (daha hızlı, macOS desteği) cazip, ama eklentiler yetişene kadar 0.18'de kalmak daha güvenli. Başlamadan önce crates.io'dan tekrar kontrol edilmeli.
+
+### 5.2 Katman katman ne kullanılacak
+
+| Katman | Bevy'de hazır olan | Bizim yazacağımız | Unreal'e göre durum |
+|---|---|---|---|
+| **Kamera ve renk** | `Hdr`, `Tonemapping`, `Bloom::NATURAL`, `AutoExposure` (metering maskesiyle), fiziksel `Exposure`, TAA | Uzay–gezegen geçişinde pozlama ayarları | ✅ Yakın |
+| **Güneş ışığı** | `DirectionalLight` (gölgeler açık), `VolumetricLight` | Gezegen ölçeği için gölge kaskadı ayarları | ✅ Yakın |
+| **Atmosfer** | `Atmosphere` (gezegen ve atmosfer yarıçapı), `ScatteringMedium` ile her gezegene ayrı atmosfer, `AtmosphereEnvironmentMapLight`, uzaydan doğru görünüm için `AtmosphereMode::Raymarched` | Gezegen başına parametreler | ✅ Yakın. Raymarched modun hangi sürümde geldiği doğrulanmalı |
+| **Bulutlar** | `bevy-volumetric-clouds` (Horizon Zero Dawn yöntemi, düz katman) · Yerel sis/bulut için `VolumetricFog` + `FogVolume` | Gezegen küresine sarılı bulut katmanı (WGSL raymarching, Perlin + Worley gürültüsü) | ⚠️ En büyük açıklardan biri |
+| **Gezegen arazisi** | Küresel arazi için hazır crate yok. `bevy_terrain` düz arazi ve GPU quadtree; geliştirici notlarında küresel arazi "ayrı crate gerekebilir" diye geçiyor | Küp-küre (cube-sphere) + her yüzde quadtree LOD, gürültüyle yükseklik, GPU'da üretim | ❌ En büyük iş kalemi |
+| **Hassasiyet** | `big_space` (kayan orijin); ışın izleme için `big_space_solari` (ray bias) | – | ✅ |
+| **Global aydınlatma** | Solari (donanım ışın izleme, isteğe bağlı DLSS Ray Reconstruction). Hâlâ deneysel | – | ⚠️ Lumen kadar olgun değil |
+| **Yıldız alanı** | `Skybox` (HDR küp harita) | Gerçek yıldız kataloğundan (ör. HYG/Gaia) küp harita üretimi veya nokta sprite'lar | ✅ Kolay |
+| **Efektler** | GPU parçacık sistemi (`bevy_hanabi` crate'i) | Motor alevi, atmosfere girişte plazma shader'ı | ⚠️ Biraz iş |
+| **Gemi ve istasyon modelleri** | glTF içe aktarma, PBR malzemeler | Varlıkların LOD'ları | ⚠️ Nanite gibi otomatik LOD yok (Bevy'nin sanal geometri/meshlet sistemi deneysel) |
+
+### 5.3 Kamera kurulumu taslağı
+
+Tip ve modül adları sürümler arasında değişiyor (ör. `BloomSettings` → `Bloom`; `AutoExposure` `core_pipeline`'dan `post_process`'e taşındı). Aşağıdaki kod fikir vermek için yazıldı; seçilen sürümün örneklerine (`examples/3d/atmosphere.rs`, `auto_exposure.rs`, `volumetric_fog.rs`) göre düzeltilmeli.
+
+```rust
+commands.spawn((
+    Camera3d::default(),
+    Hdr,
+    Tonemapping::AcesFitted,           // veya AgX / TonyMcMapface
+    Bloom::NATURAL,
+    AutoExposure::default(),           // uzaydan atmosfere geçişte pozlama
+    Atmosphere::EARTH,                 // ScatteringMedium ile başka gezegenler
+    AtmosphereSettings::default(),     // uzay görünümü için Raymarched mod
+    AtmosphereEnvironmentMapLight::default(),
+    VolumetricFog::default(),
+    FloatingOrigin,                    // big_space
+));
+
+commands.spawn((
+    DirectionalLight {
+        illuminance: light_consts::lux::RAW_SUNLIGHT,
+        shadows_enabled: true,
+        ..default()
+    },
+    VolumetricLight,
+));
+```
+
+### 5.4 Tahmini iş yükü (kaba tahmin, 1–2 geliştirici)
+
+| İş | Süre |
+|---|---|
+| Kamera, ışık, atmosfer, yıldız alanı, `big_space` entegrasyonu | 1–2 hafta |
+| Küresel gezegen arazisi (cube-sphere + quadtree LOD + GPU üretimi) | 6–10 hafta |
+| Gezegen ölçeğinde hacimsel bulutlar | 3–6 hafta |
+| Efektler (motor alevi, atmosfere giriş) | 2–3 hafta |
+| **Toplam** | **yaklaşık 3–5 ay** render geliştirmesi |
+
+Unreal'de bu işlerin büyük kısmı hazır geliyor veya bir Fab eklentisiyle birkaç günde kuruluyor. Seçim şuna dayanıyor: **3–5 aylık render işi ve daha düşük görsel tavan** karşılığında **tamamen Rust, telifsiz, hafif bir motor**.
+
+### 5.5 Bevy prototipi (2 hafta)
+
+1. Bevy 0.18 + `big_space` + atmosfer + `AutoExposure` ile yörüngeden bir gezegen görünümü.
+2. Basit bir küp-küre gezegen (LOD olmadan) ve üzerine yaklaşma.
+3. `bevy-volumetric-clouds` ile alçak irtifada bulut testi.
+4. Ölçüt: Aynı sahnenin Unreal prototipiyle yan yana ekran görüntüsü karşılaştırması. Ekip, aradaki farkın 3–5 aylık işe değip değmediğine buna bakarak karar verir.
+
+Referanslar: küp-küre ve quadtree yaklaşımı için [arXiv 1803.04612](https://arxiv.org/abs/1803.04612); hacimsel bulut tekniği için [Frostbite tezi](https://publications.lib.chalmers.se/records/fulltext/241770/241770.pdf); Godot'daki açık kaynak (MIT) [Procedural Planet – Chunked LOD](https://godotengine.org/asset-library/asset/4942) uygulaması fikir kaynağı olarak.
+
 ## Kaynaklar
 
 - [Bevy 0.18 sürüm notları](https://bevy.org/news/bevy-0-18/) · [Bevy 0.19](https://bevy.org/news/bevy-0-19/) · [Bevy 0.20](https://bevy.org/news/bevy-0-20/)
+- Bevy görsel: [Atmosfer örneği](https://bevy.org/examples/3d-rendering/atmosphere/) · [Atmosphere kaynak kodu](https://docs.rs/bevy_pbr/latest/src/bevy_pbr/atmosphere/mod.rs.html) · [Raymarched atmosfer notu](https://cocalc.com/github/bevyengine/bevy/blob/main/release-content/release-notes/raymarched-atmosphere-space-views.md) · [Volumetric fog örneği](https://bevy.org/examples/3d-rendering/volumetric-fog/) · [Auto exposure örneği](https://docs.rs/bevy/0.17.3/src/auto_exposure/auto_exposure.rs.html) · [bevy-volumetric-clouds](https://docs.rs/bevy-volumetric-clouds) · [bevy_terrain geliştirme notları](https://github.com/kurtkuehnert/bevy_terrain/blob/main/docs/development.md) · [Solari (Bevy 0.19)](https://jms55.github.io/posts/2026-04-12-solari-bevy-0-19) · [big_space_solari](https://docs.rs/crate/big_space_solari/0.2.0/source/src/ray_bias.rs)
 - [big_space (GitHub)](https://github.com/aevyrie/big_space) · [docs.rs](https://docs.rs/crate/big_space/latest)
 - [Avian fizik motoru](https://raw.githubusercontent.com/avianphysics/avian/main/README.md) · [avian3d docs](https://docs.rs/avian3d)
 - [Godot: Large world coordinates](https://docs.godotengine.org/en/stable/tutorials/physics/large_world_coordinates.html) · [Godot: GPU'da çift hassasiyet taklidi](https://godotengine.org/article/emulating-double-precision-gpu-render-large-worlds) · [Godot: Jolt Physics](https://docs.godotengine.org/en/stable/tutorials/physics/using_jolt_physics.html)
