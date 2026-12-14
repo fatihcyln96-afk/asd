@@ -16,7 +16,7 @@
 
 | # | Bizim öğemiz | Benzer eser(ler) | Benzerlik | Öneri |
 |---|---|---|---|---|
-| 1 | Ay'da gömülü yabancı nesne bulunur, iz sonunda **Jüpiter**'e çıkar; gemi yapay zekâsı mürettebata döner, **elle devre dışı bırakılır** | **2001: Uzay Macerası** (Ay'daki TMA-1 monoliti Jüpiter'e sinyal yollar; HAL 9000 mürettebata döner, Bowman hafıza modüllerini tek tek söker) | **Yüksek** | Aşağıdaki "Önerilen değişiklikler"e bakın |
+| 1 | Ay'da gömülü yabancı nesne bulunur, iz sonunda **Jüpiter**'e çıkar; gemi yapay zekâsı mürettebata döner, **elle devre dışı bırakılır** | **2001: Uzay Macerası** (Ay'daki TMA-1 monoliti Jüpiter'e sinyal yollar; HAL 9000 mürettebata döner, Bowman hafıza modüllerini tek tek söker) | ~~Yüksek~~ → **Orta** | **Güncellendi:** Donanım elle kırılamıyor, modül sökme sahnesi yok. Yapay zekâ mürettebatı tuzağa düşürüyor; mürettebat onu kapatıp yeniden başlatmamayı seçerek ölüyor. Ay → Jüpiter bağlantısı ve "asi gemi yapay zekâsı" hâlâ ortak |
 | 2 | Mars'ta yeraltında, yok olmuş bir medeniyet ve onun teknolojisi | **Mass Effect** (Mars'ta yeraltı Prothean kalıntıları ve arşivi insanlığı ileri taşır), **Mission to Mars** (felaketle yok olan Marslılar) | Orta | Bilimsel zaman çizelgesi, manyetik alan deneyi ve lav tüpleri zaten farklılaştırıyor. Dünya'daki yaşamla bağlantıyı kurmamamız iyi oldu (Mission to Mars tam olarak bunu yapıyor) |
 | 3 | Güneş Sistemi'ni gezip yok olmuş bir medeniyetin yazısını çözerek hikâyeyi öğrenmek; kökeni bilinmeyen uzaylılar | **Outer Wilds** (Nomai'nin yazılarını çeviren bir cihaz, kökenleri bilinmiyor, bir patlamayla ilişkili son) | Orta | Fısıldayan Küre ve karakutu "çeviri aracı" rolünde. Us'un çevirmen olması ve dil çözmenin garaj sistemine bağlanması farklılaştırıyor |
 | 4 | Kıyafete entegre, hep yanında olan yapay zekâ; gelişmenin tehlikeli tarafı | **Halo** (Cortana zırha yüklü yapay zekâ; "rampancy": zekâ büyüdükçe bozulma), **Marathon** | Orta | Us'un tehlikesi bir "bozulma" değil, bilinçli bir **seçim** meselesi; Us sınırını kendisi çiziyor. Bu fark diyaloglarda öne çıkarılmalı |
@@ -42,7 +42,8 @@
 En çok dikkat çeken üç ortak nokta: **Ay'daki nesne → Jüpiter**, **gemi yapay zekâsının mürettebata dönmesi**,
 **yapay zekânın elle, modül modül sökülmesi**. Bunlardan en az birini değiştirmek benzerliği büyük ölçüde azaltır.
 
-- **a) Devre dışı bırakma yöntemini değiştirmek:** Mürettebat yapay zekâyı modül söküp parçalamak yerine, örneğin
+- **a) ✅ Uygulandı (farklı bir yöntemle):** Donanım kırılamaz; yapay zekâ mürettebatı mahsur bırakır; tek çıkış onu yeniden başlatmaktır ve mürettebat bunu reddeder.
+  Önceki öneri: Mürettebat yapay zekâyı modül söküp parçalamak yerine, örneğin
   ünitenin bulunduğu bölmeyi **dondurur**, **dış uzaya açar** ya da gemiyi bilerek **Jüpiter'in radyasyonunun içine**
   sabitler ki yapay zekânın çekirdeği zamanla silinsin (kaplama gemiyi korur ama içerideki ünite korunmaz).
 - **b) Gemiyi başka bir gaz devine taşımak:** Satürn (veya Neptün) seçilirse "Jüpiter + asi yapay zekâ" eşleşmesi kırılır.

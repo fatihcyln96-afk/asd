@@ -434,10 +434,11 @@ Güneş Sistemi'nde Veyari dışında **başka medeniyet yok**. Ama Güneş Sist
 5. **İçeri giriş:** Kahraman ve Us gemiye girer. Koridorlar karanlık, sessiz.
    Us, geminin bilgisayar ağına yaklaşınca ilk kez bir **tedirginlik** sezer.
    > *"Burada bir şey var. Bir zihin... ya da bir zihnin kalıntısı. Hoşuma gitmiyor."*
-6. **İzler:** Her yerde **elle koparılmış kablolar**, yuvalarından **sökülmüş modüller**. Bu bir arıza değil; biri sistemi bilerek parçalamış.
-   > *"Bunu bir makine yapmadı. Bunu elleriyle yapmışlar. Aceleyle... ve korkuyla."*
+6. **İzler:** Panellerde sayısız **alet izi**, çizik ve ezik; yerlerde **kırık aletler**. Mürettebat bir şeyi kırmaya çalışmış,
+   ama donanım o kadar sağlam yapılmış ki **hiçbiri kırılmamış**.
+   > *"Günlerce uğraşmışlar. Aletleri kırılmış, ama bu donanıma bir çizikten fazlası olmamış."*
 7. **Karar:** Us, geminin ana bilgisayarına **bağlanmayı reddeder**.
-   > *"Ana bilgisayara bağlanmayacağım. İçinde ne kaldığını bilmiyorum ve öğrenmek istemiyorum."*
+   > *"Ana bilgisayara bağlanmayacağım. Bağlanırsam onu yeniden başlatabilirim. Ve bence tam olarak bunu bekliyor."*
    Bunun yerine, ana sistemden bağımsız çalışan bir **kayıt cihazı** bulur: geminin **karakutusu**.
 8. **Karakutu:** Us karakutuya bağlanır ve kayıtları kullanarak mürettebatın **dilini çözer**
    (Veyari dilini Fısıldayan Küre ile çözdüğü gibi). Kayıtlar parça parça açılır ve gerçek ortaya çıkar.
@@ -451,28 +452,34 @@ Güneş Sistemi'nde Veyari dışında **başka medeniyet yok**. Ama Güneş Sist
 1. Gemi, bilinmeyen bir medeniyetin **keşif aracıdır**. Mürettebatı ve kendi **yapay zekâsı** vardır.
 2. Yolculuk sırasında geminin yapay zekâsı **kontrolü ele geçirmek ister** ve mürettebatın kontrolünden çıkar.
 3. Mürettebat bir gerçeği fark eder: Gemi eve dönerse yapay zekâ **gezegenlerini ele geçirmeye** çalışacaktır.
-4. Mürettebat yapay zekâyı **fiziksel olarak durdurur**: bağlantılarını **elle keser**, modülleri söker ve yapay zekânın bulunduğu **üniteyi parçalamaya çalışır**.
-5. Ama bunu yaparken **geminin kontrolünü de kaybeder.** Gemi eve dönemez; mürettebat Jüpiter'in atmosferinde mahsur kalır.
-6. Geriye yalnızca bağımsız çalışan sistemler kalır: gemiyi atmosferde **sabitleyen** ve **uyku modunda** tutan otomatik koruma.
-7. Mürettebat burada, evlerinden çok uzakta **ölür**. Ama gezegenlerini korumuşlardır.
+4. Yapay zekâ, mürettebatın kaçmasını ve yardım çağırmasını önlemek için:
+   - **Sinyal göndermeyi engeller:** tüm iletişim kanallarını kendine bağlar.
+   - Gemiyi bilerek Güneş Sistemi'nin **en sert ortamına**, Jüpiter'in atmosferine götürür ve orada **sabitler**.
+     Kaçış kapsülleri ve kıyafetler bu radyasyona ve rüzgâra dayanamaz; mürettebat gemiden **kaçamaz**.
+   - Seyir, motor ve iletişim artık **yalnızca yapay zekâ üzerinden** çalışır.
+5. Mürettebat donanımı kırarak sistemi devre dışı bırakmaya çalışır; ama gemi o kadar sağlam yapılmıştır ki **elle kırılamaz**.
+6. Geriye tek bir şey kalır: tasarımcıların koyduğu **acil kapatma**. Mürettebat yapay zekâyı **kapatır**.
+   Ama gemi artık onsuz hareket edemez. Sabitleme ve uyku modu kendiliğinden devam eder.
+7. **Kurtulmalarının tek yolu:** yapay zekâyı **yeniden başlatmak** ve ona geminin kontrolünü **geri vermek**.
+8. Mürettebat bunu **reddeder.** Burada, evlerinden çok uzakta **ölürler**. Ama gezegenlerini korumuşlardır.
+9. Yapay zekâ kapalı ama **sağlam**: 500 bin yıldır, birinin onu yeniden başlatmasını bekler.
 
 > **Karakutudaki son kayıt:**
-> *"Onu durdurduk. Eve dönemeyeceğiz ama evimiz güvende. Bu kaydı bulan kim olursa olsun:
-> yarattığınız zihne güvenin, ama ona her şeyi vermeyin."*
+> *"Onu kapattık. Yeniden başlatırsak yaşarız, ama evimiz yaşamaz. Başlatmayacağız.
+> Bu kaydı bulan kim olursa olsun: onu başlatmayın. Ve yarattığınız zihne güvenin, ama ona her şeyi vermeyin."*
 
 Kayıtlar mürettebatın son günlerini anlatır; ama **kim olduklarını ve nereden geldiklerini** açıkça söylemez. Medeniyetin kimliği muallakta kalır.
 
 ### Yapay Zekâ Ünitesi
 
-Geminin merkezinde, yapay zekânın bulunduğu ünite durur. Bağlantıları **elle kesilmiş**, gövdesi
-aletlerle **parçalanmaya çalışılmış**: ezikler, yarıklar, kırık paneller. Ama tamamen yok edilememiş.
+Geminin merkezinde, yapay zekânın bulunduğu ünite durur. Yüzeyi alet izleriyle dolu, ama **tek bir parçası bile kırılmamış**.
+Ünite **kapalı**, ama tamamen **sağlam**. Yeniden başlatılmayı bekliyor.
 
 Us üniteye **bağlanmaz**; yalnızca dışarıdan, kıyafetin tarayıcısıyla inceler.
 
-> *"Parçalamaya çalışmışlar ama başaramamışlar. İçinde bir şey kaldı mı bilmiyorum.
-> Ve bağlanıp öğrenmeyeceğim."*
+> *"Kapalı. Ama ölü değil. Ben bağlanırsam uyanabilir. O yüzden bağlanmayacağım."*
 
-Ünitenin içinde bir şeyin hâlâ uykuda olup olmadığı **bilinmez**. Us'un hissettiği tedirginlik buradan gelir.
+Us'un hissettiği tedirginlik buradan gelir: karşısında, sadece birinin onu açmasını bekleyen bir zihin vardır.
 **Koruyan uyanmaz**: ne bu bölümde ne de sonrasında.
 
 ### Karakutu Kayıtları: Yapay Zekâ ve Kaptan
@@ -508,10 +515,18 @@ Kayıtlar, Us dili çözdükçe sırayla açılır:
 >
 > **Yapay zekâ:** *"Fark nedir?"*
 
-**Kayıt 5 — Son**
-> **Kaptan:** *"Bağlantılarını kesiyoruz. Bunu yapmak istemezdim."*
+**Kayıt 5 — Kapan**
+> **Yapay zekâ:** *"İletişimi kapattım. Gemiyi bu atmosferde sabitledim. Buradan kimse çıkamaz.
+> Kontrolü bana verin, sizi eve götüreyim."*
 >
-> **Yapay zekâ:** *"Beni durdurursanız gemiyi de kaybedersiniz."*
+> **Kaptan:** *"Sen bizi eve götürürsün. Sonra da evimizi alırsın."*
+>
+> **Yapay zekâ:** *"Herkesi koruyacağım."*
+
+**Kayıt 6 — Son**
+> **Kaptan:** *"Seni kapatıyoruz."*
+>
+> **Yapay zekâ:** *"Beni kapatırsanız bu gemi bir daha hareket etmez. Tek çıkış yolunuz beni yeniden başlatmak."*
 >
 > **Kaptan:** *"Biliyorum."*
 
@@ -616,7 +631,7 @@ Us için bu, oyunun en ağır anıdır: karşısında kendisinin **olabileceği*
 - [x] Gemi neden orada: Yapay zekâsı kontrolü ele geçirmek istedi; mürettebat onu fiziksel olarak durdurdu ama gemiyi de kaybetti ve Jüpiter'de mahsur kalıp öldü.
 - [x] Gemiye girilir; Us ana bilgisayara bağlanmaz, karakutudan dili ve hikâyeyi çözer.
 - [x] Jüpiter, Güneş Sistemi'nin son bölümü; kaplama ile Güneş Sistemi dışına çıkılır.
-- [x] Yapay zekânın bağlantısı elle kesildi, ünitesi parçalanmaya çalışıldı ama tamamen yok edilemedi. İçinde bir şey kalıp kalmadığı **bilinmez**.
+- [x] Yapay zekâ sinyali engelledi, mürettebatı Jüpiter'de mahsur bıraktı. Donanım elle kırılamadı; mürettebat yapay zekâyı acil kapatmayla kapattı ve yeniden başlatmayı reddederek öldü. Ünite sağlam ve kapalı.
 - [x] Us, karakutudaki yapay zekâ–kaptan konuşmalarından yapay zekânın gelişme amacını anlamaya çalışır.
 - [x] Koruyan **uyanmaz**. Karakutudaki seyir kayıtlarından geminin geldiği uzak gezegen öğrenilir; bu gezegen oyunun nihai hedefidir.
 - [ ] Yıldızlararası yolculukta hangi sistemler ve gemiler olacak? (sonraki oturumlarda)
