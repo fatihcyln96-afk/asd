@@ -178,7 +178,7 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 ### Akış
 1. **Varış:** Mars yüzeyi kızıl, soğuk ve ölü. Us eski nehir yataklarını ve kurumuş göl havzalarını gösterir.
    > *"Burada bir zamanlar su akıyordu. Bir okyanus belki."*
-2. **Giriş:** Kristal, yaklaştıkça hafifçe parlamaya başlar ve onları bir volkan yamacına yönlendirir.
+2. **Giriş:** Kırlangıç'ın enerji çekirdeğindeki kristal, belli bir yöne yaklaştıkça daha parlak atmaya başlar ve onları bir volkan yamacına yönlendirir.
    Doğal görünen bir mağara ağzının yanında **fazla düzgün**, küçük bir giriş bulunur.
    > *"Bu kenarlar çok düzgün. Doğa böyle kesmez."*
 3. **Mağara:** Dar bir geçit, sonra devasa bir lav tüpü. Duvarlarda kristale benzeyen damarlar.
@@ -190,6 +190,8 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
    > *"Bu boşluk... bizim kristalimizin şekli."*
 6. **İlk medeniyet:** Marslılar. ~3,7 milyar yıl önce **tamamen yok olmuşlar**. Geride kimse, hiçbir canlı iz kalmamış.
    > *"Gezegenleri ölürken yerin altına sığınmışlar. Sonra bir patlama... ve hepsi bitmiş."*
+7. **Fısıldayan Küre:** Şehrin en derinindeki arşiv odasında bulunur. Us ilk kelimeleri çözer: **Veyari** ve **Ruun**.
+   Küre'deki bir yıldız haritası sürekli "kızgın kardeş" diye anılan bir noktayı gösterir: **Venüs**. Sonraki hedef belirlenir.
 
 ### Toplanabilecek Nesne Örnekleri (Bölüm 2)
 

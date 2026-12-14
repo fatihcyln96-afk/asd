@@ -315,15 +315,167 @@ Pencereden Dünya görünür. Kahraman bir süre ona bakar, sonra haritayı aça
 
 ---
 
+## Bölüm 2: Mars — "Yeraltı Şehirleri"
+
+### A2.1 — Kızıl Sessizlik
+| | |
+|---|---|
+| **Tetikleyici** | Kırlangıç Mars yörüngesine girer |
+| **Süre** | ~90 sn |
+| **Mekân / Zaman** | Mars yörüngesi → Tharsis bölgesi, gün batımı |
+
+**Kamera:** Yörüngeden Mars: kızıl, tozlu. Tharsis'in dev volkanları ufukta. Us ekrana **kurumuş nehir yataklarını** ve göl havzalarını işaretler.
+İniş. Gemi yere değdiğinde Güneş batmaktadır ve gökyüzü, Mars'a özgü şekilde, Güneş'in çevresinde **maviye** döner.
+
+**Diyalog:**
+> **Us:** *"Burada bir zamanlar su akıyordu. Bir okyanus belki."*
+>
+> **Kahraman:** *"Şimdi?"*
+>
+> **Us:** *"Şimdi sadece toz. Ve eksi altmış derece."*
+>
+> *(Kahraman gün batımına bakar.)*
+>
+> **Kahraman:** *"Gün batımı mavi."*
+>
+> **Us:** *"Burada öyle. Bir zamanlar her şeyin mavi olduğu bir gezegenin son hatırası gibi."*
+
+> **Bilimsel not:** Mars'ta gündüz gökyüzü sarımsı-kızıldır, gün batımı ise toz parçacıkları nedeniyle mavidir (Curiosity ve Perseverance fotoğrafladı).
+> Mars'ın atmosferi Dünya'nınkinin yaklaşık %1'i kadardır; ortalama sıcaklık yaklaşık -60 °C'dir.
+
+**Oyuna dönüş:** Mars yüzeyinde ilk keşif; Kurumuş Göl Tuzu ve Lav Tüpü Bazaltı toplanabilir.
+
+---
+
+### A2.2 — Fazla Düzgün
+| | |
+|---|---|
+| **Tetikleyici** | Kırlangıç Tharsis üzerinde alçak uçuşa geçer |
+| **Süre** | ~60 sn |
+| **Mekân / Zaman** | Bir volkanın yamacı |
+
+**Kamera:** Kokpitte enerji çekirdeğinin ışığı **güçlenmeye** başlar; kristal belli bir yöne yaklaştıkça daha parlak atar.
+Gemi ışığın en güçlü olduğu yere iner. Yamaçta, yerin içine açılan karanlık, yuvarlak bir çöküntü deliği: bir lav tüpünün "çatı penceresi".
+Yanında, tozun altında yarı gömülü, **köşeleri dümdüz** küçük bir giriş.
+
+**Diyalog:**
+> **Us:** *"Kristal burayı tanıyor. Çekirdeğin ışığı hiç bu kadar güçlü olmadı."*
+>
+> *(Kahraman girişin kenarına dokunur.)*
+>
+> **Us:** *"Bu kenarlar çok düzgün. Doğa böyle kesmez."*
+>
+> **Kahraman:** *"Fazla düzenli."*
+>
+> **Us:** *"Kristaldeki şok izleri gibi."*
+
+> **Not:** "Fazla düzenli" ifadesi A1.3'e bilinçli bir göndermedir.
+> **Bilimsel not:** Tharsis'teki volkanların yamaçlarında, lav tüplerine açılan gerçek çöküntü delikleri (mağara girişi adayları) bulunur.
+
+**Oyuna dönüş:** Dar geçitte ilerleme; alet koluyla tıkalı bölümlerin açılması.
+
+---
+
+### A2.3 — Yeraltı Şehri
+| | |
+|---|---|
+| **Tetikleyici** | Geçit, ana lav tüpüne açılır |
+| **Süre** | ~90 sn |
+| **Mekân / Zaman** | Dev lav tüpü, mutlak karanlık |
+
+**Kamera:** Kask ışığı ileriye uzanır ve **hiçbir şeye çarpmaz**; boşluk çok büyük. Duvarlardaki kristal damarları, ışık değdikçe
+**birer birer yanmaya** başlar. Işık dalga gibi yayılır ve şehri ortaya çıkarır: kayaya oyulmuş teraslar, tüpün iki yakasını birleştiren köprüler,
+tavandan sarkan kuleler. Her şey tozla örtülü, kıpırtısız.
+
+**Diyalog:**
+> *(Uzun bir sessizlik. Sadece nefes.)*
+>
+> **Us:** *"Nabzın yükseldi."*
+>
+> **Kahraman:** *"Seninki de yükselseydi."*
+>
+> **Us:** *"Yükseldi. Bir şekilde."*
+>
+> *(Kamera şehrin üzerinden yavaşça geçer.)*
+>
+> **Us:** *"Gezegenleri ölürken yerin altına sığınmışlar."*
+
+> **Bilimsel not:** Mars'ın düşük yerçekimi nedeniyle lav tüplerinin Dünya'dakilerden çok daha geniş olabileceği düşünülür;
+> yeraltı, yüzeydeki radyasyondan koruma sağlar.
+
+**Oyuna dönüş:** Şehirde serbest keşif; Marslı Işık Damarı, Radyasyon Örtüsü Parçası ve Marslı Yazıt Tableti toplanabilir.
+
+---
+
+### A2.4 — Boş Yuva
+| | |
+|---|---|
+| **Tetikleyici** | Şehrin çökmüş bölümüne ulaşılır |
+| **Süre** | ~90 sn |
+| **Mekân / Zaman** | Patlama merkezi |
+
+**Kamera:** Tavan çökmüş; yukarıdan ince bir ışık sızıyor. Kayalar **erimiş ve camlaşmış**. Duvarlarda kristaldekiyle aynı şok izleri.
+Merkezde devasa, yarısı erimiş bir yapı: birbirine bağlı halkalar, kollar, kristal yuvaları. Yuvaların çoğu kırık; biri **sağlam ve boş**.
+Us, Kırlangıç'taki kristalin taramasını bu boşluğun üzerine yansıtır. İki şekil **birebir** örtüşür.
+
+**Diyalog:**
+> **Us:** *"Kristal buradan koptu. Patlamanın merkezi burası."*
+>
+> **Us:** *"Bu bir makine. Gezegen büyüklüğünde bir iş için yapılmış bir makine."*
+>
+> *(Tarama boşluğun üzerine oturur.)*
+>
+> **Us:** *"Bu boşluk... bizim kristalimizin şekli."*
+>
+> **Kahraman:** *"Burada ne yapmaya çalışıyorlardı?"*
+>
+> **Us:** *"Henüz bilmiyorum. Ama öğreneceğim."*
+
+> **Not:** Makinenin bir **manyetik alan motoru** olduğu ve patlamanın nedeni burada **söylenmez**; Küre çözüldükçe öğrenilir,
+> hata ise Bölüm 5'te (Merkür) anlaşılır.
+
+**Oyuna dönüş:** Patlama alanının keşfi; arşiv odasına giden yol açılır.
+
+---
+
+### A2.5 — İlk Fısıltı
+| | |
+|---|---|
+| **Tetikleyici** | Fısıldayan Küre'ye dokunulur |
+| **Süre** | ~120 sn |
+| **Mekân / Zaman** | Şehrin en derinindeki arşiv odası |
+
+**Kamera:** Küçük, yuvarlak, sessiz bir oda. Ortada bir kaide, üzerinde avuç büyüklüğünde bir küre. Kahraman dokunur;
+küre **belli belirsiz bir fısıltı** yayar, yüzeyinde ışık desenleri dolaşır. Us bağlanır. Kask arayüzünde anlaşılmaz semboller akar,
+sonra **tek tek Türkçeye** dönmeye başlar.
+
+**Diyalog:**
+> **Us:** *"Bu bir bilgisayar. Bir arşiv. Tüm hikâyeleri burada..."*
+>
+> **Us:** *"...ve bana kendi dillerini öğretiyor. Sanki biri gelip okusun diye yapılmış."*
+>
+> *(Semboller bir kelimede durur.)*
+>
+> **Us:** *"Kendilerine **Veyari** diyorlar. Işığı taşıyanlar."*
+>
+> **Us:** *"Gezegenlerine de **Ruun**. Mars... onların evi Ruun'du."*
+>
+> *(Semboller yeniden akar ve bir yıldız haritasında durur. Güneş'e yakın, parlak bir nokta yanıp söner.)*
+>
+> **Us:** *"Bir kelime sürekli tekrarlanıyor. 'Kızgın kardeş.' Ve hep bu noktayı gösteriyorlar."*
+>
+> **Kahraman:** *"Venüs."*
+>
+> **Us:** *"Komşularını izliyorlarmış. Neden, bilmiyorum."*
+
+**Oyuna dönüş:** Küre garajın Arşivi'ne alınır. Hedef: Venüs. Bölüm 3 başlar.
+
+---
+
 ## Diğer Bölümler: Sahne Listesi (taslak, detaylandırılacak)
 
 | Kod | Bölüm | Ad | Tetikleyici |
 |---|---|---|---|
-| A2.1 | Mars | Kızıl Sessizlik | Mars'a varış |
-| A2.2 | Mars | Fazla Düzgün | Girişin bulunması |
-| A2.3 | Mars | Yeraltı Şehri | Şehrin ilk görünüşü |
-| A2.4 | Mars | Boş Yuva | Patlama merkezi ve manyetik alan motoru |
-| A2.5 | Mars | İlk Fısıltı | Fısıldayan Küre'nin bulunması |
 | A3.1 | Venüs | Bulutların İçine | Atmosfere giriş |
 | A3.2 | Venüs | Kızgın Kardeş | Küre'nin Venüs kaydının çözülmesi |
 | A4.1 | Psyche | Demir Kalp | Psyche'ye varış |
