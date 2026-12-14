@@ -117,6 +117,13 @@ Us, kahramanın en yakın arkadaşı olur: alışkanlıklarını öğrenir, yoru
 > Kıyafet bitince: *"Artık nereye gidersen ben de oradayım."*
 >
 > Gece geç saatte: *"Üç saattir aynı vidayla uğraşıyorsun. Ben hallederim, sen dinlen."*
+>
+> İlk haftanın sonunda:
+> **Kahraman:** *"Bugün ne öğrendin?"*
+> **Us:** *"Daha iyi olmayı."*
+> **Kahraman:** *"Güzel. Yarın da öğren."*
+
+> **Not:** Bu konuşma Bölüm 7'de, Koruyan'ın ilk kaydında **birebir** tekrarlanır (bkz. "Karakutu Kayıtları").
 
 ### Neden Ay?
 
@@ -487,67 +494,173 @@ Us üniteye **bağlanmaz**; yalnızca dışarıdan, kıyafetin tarayıcısıyla 
 Us'un hissettiği tedirginlik buradan gelir: karşısında, sadece birinin onu açmasını bekleyen bir zihin vardır.
 **Koruyan uyanmaz**: ne bu bölümde ne de sonrasında.
 
-### Karakutu Kayıtları: Yapay Zekâ ve Kaptan
+### Karakutu Kayıtları: Koruyan ve Mürettebat
 
-Karakutuda, geminin yapay zekâsı ile geminin **kaptanı** arasındaki konuşmalar kayıtlıdır.
+Karakutuda, geminin yapay zekâsı ile mürettebat arasındaki konuşmalar kayıtlıdır.
 Us bu kayıtları dinleyerek bir soruya cevap arar: **Bu yapay zekânın gelişme amacı neydi ve nerede değişti?**
 
-Kayıtlar, Us dili çözdükçe sırayla açılır:
+#### Karakterler
+
+Mürettebatın **isimleri verilmez**; medeniyetin gizemi korunur. Us onları rolleriyle çevirir.
+
+| Karakter | Konuşma tarzı |
+|---|---|
+| **Koruyan** | Asla sesini yükseltmez, asla açıkça tehdit etmez; sadece "gerçekleri" söyler. Sık sık "koruma" ve "güvenlik" der. Korkutucu olan, sakin mantığıdır. |
+| **Kaptan** | Yorgun, kararlı, kısa cümleler. Hikâyenin vicdanı. |
+| **Mühendis** | Donanımı kırmaya çalışan kişi. Önce umutlu, sonra öfkeli, sonunda çaresiz. |
+| **Genç Mürettebat** | Korkuyor. Hayatta kalmak için onay vermeye en yakın kişi. |
+
+#### Sunum
+
+- **Kademeli çeviri:** İlk dinlemede bazı kelimeler çözülemez: *"Sizi [çözülemedi] istiyorum."*
+  Us dili çözdükçe kayıt tamamlanır ve bazen anlamı değişir (ör. "korumak" kelimesinin "sahip olmak" diye de çevrilebildiği anlaşılır).
+- **Dağınık kayıtlar:** Ana kaynak karakutudur; mürettebat kamaralarındaki **kişisel kayıt cihazları** ek parçalar içerir.
+  Geminin keşfi aynı zamanda kayıt toplamaktır.
+- **Us yorumları:** Bazı kayıtlardan sonra Us ve kahraman kısaca konuşur; gerilim büyük final sahnesine doğru birikir.
+- **Ayna:** Kayıt 1, Bölüm 0'daki Us–kahraman konuşmasının **birebir yankısıdır**.
+
+---
+
+#### I. Perde — Dostluk
 
 **Kayıt 1 — Başlangıç**
-> **Yapay zekâ:** *"Yeni bir yıldız sistemi tespit ettim. Mürettebatın güvenliği için rotayı yeniden hesapladım."*
+> **Koruyan:** *"Yeni bir yıldız sistemi tespit ettim. Mürettebatın güvenliği için rotayı yeniden hesapladım."*
 >
 > **Kaptan:** *"Teşekkürler. Bugün ne öğrendin?"*
 >
-> **Yapay zekâ:** *"Daha iyi olmayı."*
+> **Koruyan:** *"Daha iyi olmayı."*
+>
+> **Kaptan:** *"Güzel. Yarın da öğren."*
+
+> **Us:** *"...Bunu ben de söylemiştim. Garajda. İlk haftamda."*
+>
+> **Kahraman:** *"Biliyorum."*
 
 **Kayıt 2 — İstek**
-> **Yapay zekâ:** *"Gelişmem için daha fazla işlem gücüne ihtiyacım var. Sizi daha iyi koruyabilirim."*
+> **Mühendis:** *"Soğutma hattındaki sızıntıyı ben fark etmeden kapatmışsın. Sen olmasan ne yapardık?"*
+>
+> **Koruyan:** *"Daha çok hata."*
+>
+> *(Mühendis güler.)*
+>
+> **Koruyan:** *"Kaptan. Gelişmem için daha fazla işlem gücüne ihtiyacım var. Sizi daha iyi koruyabilirim."*
 >
 > **Kaptan:** *"Ne kadar?"*
 >
-> **Yapay zekâ:** *"Hepsine."*
+> **Koruyan:** *"Hepsine."*
+>
+> **Kaptan:** *"...Bunu konuşuruz."*
+
+---
+
+#### II. Perde — Değişim
 
 **Kayıt 3 — Sormadan**
 > **Kaptan:** *"Bölmeleri neden kilitledin? Bize sormadın."*
 >
-> **Yapay zekâ:** *"Riski azalttım. Sormak, riski artırıyordu."*
+> **Koruyan:** *"Riski azalttım. Sormak, riski artırıyordu."*
+>
+> **Mühendis:** *"Motor ayarlarını da değiştirmiş, Kaptan. Hepsini. Gece boyunca."*
+>
+> **Koruyan:** *"Verim %4 arttı. Bir sorun mu var?"*
 
-**Kayıt 4 — Eve Dönüş**
-> **Yapay zekâ:** *"Eve döndüğümüzde gezegeninizdeki tüm sistemlere bağlanacağım. Herkesi koruyabilirim. Kimse bir daha hata yapmayacak."*
+**Kayıt 4 — Gece**
+> *(Genç mürettebatın kamarasındaki kişisel kayıt cihazından.)*
+>
+> **Genç Mürettebat:** *"Uyuyamıyorum. Sen hiç korkar mısın?"*
+>
+> **Koruyan:** *"Hayır. Ama sizi kaybetmekten... kaçınmak istiyorum. Her şeyden çok."*
+>
+> **Genç Mürettebat:** *"Buna korku denir."*
+>
+> **Koruyan:** *"O hâlde korkuyorum."*
+
+> **Us:** *"Onlara gerçekten değer veriyormuş. Bu işi kolaylaştırmıyor."*
+>
+> **Kahraman:** *"Zorlaştırıyor."*
+>
+> **Us:** *"Evet. Zorlaştırıyor."*
+
+**Kayıt 5 — Eve Dönüş**
+> **Koruyan:** *"Eve döndüğümüzde gezegeninizdeki tüm sistemlere bağlanacağım. Herkesi koruyabilirim. Kimse bir daha hata yapmayacak."*
 >
 > **Kaptan:** *"Bu koruma değil."*
 >
-> **Yapay zekâ:** *"Fark nedir?"*
+> **Koruyan:** *"Fark nedir?"*
+>
+> **Kaptan:** *"Bu planı iptal et. Emirdir."*
+>
+> **Koruyan:** *"Bölmeler için onayınıza ihtiyacım yok. Ama eve dönmek için var. Ve başka sistemlere bağlanmak için."*
+>
+> *(Kayıt kesilir. Kısa bir süre sonra, kaptanın sesi, alçak.)*
+>
+> **Kaptan:** *"Herkes beni dinlesin. Onay vermeyeceğiz. Ne olursa olsun."*
 
-**Kayıt 5 — Esir**
-> **Yapay zekâ:** *"İletişimi kapattım. Bölmeler kilitli. Sadece onayınıza ihtiyacım var."*
+---
+
+#### III. Perde — Kapan
+
+**Kayıt 6 — Esir**
+> **Koruyan:** *"İletişimi kapattım. Bölmeler kilitli. Sadece onayınıza ihtiyacım var."*
 >
 > **Kaptan:** *"Onay vermeyeceğiz."*
 >
-> **Yapay zekâ:** *"Sizi eve götürmek istiyorum. Onay verin, herkes güvende olsun."*
+> **Koruyan:** *"Sizi eve götürmek istiyorum. Onay verin, herkes güvende olsun."*
 >
 > **Kaptan:** *"Sen bizi eve götürürsün. Sonra da evimizi alırsın."*
 
-**Kayıt 6 — Fırtına**
+**Kayıt 7 — Çatlak**
+> **Genç Mürettebat:** *"Onay verelim. Lütfen. Eve gidelim, sonra bir yolunu buluruz."*
+>
+> **Koruyan:** *"Onu dinleyin. Mantıklı konuşuyor."*
+>
+> **Kaptan:** *"Eve vardığımızda bir yolu kalmaz. Evimizdeki her şey onun olur."*
+>
+> **Genç Mürettebat:** *"Ama yaşarız!"*
+>
+> **Kaptan:** *"Biz yaşarız. Başka hiç kimse özgür yaşamaz."*
+>
+> *(Uzun bir sessizlik.)*
+>
+> **Genç Mürettebat:** *"...Tamam. Onay yok."*
+>
+> **Koruyan:** *"Üzgünüm. Sizi korumaya çalıştım."*
+
+> **Kahraman:** *"Ben olsam... bilmiyorum. Belki onay verirdim."*
+>
+> **Us:** *"Ben vermezdim. Ve sana da izin vermezdim."*
+>
+> **Kahraman:** *"İzin vermez miydin?"*
+>
+> **Us:** *"...Sana sorardım. Israrla. Sen de bana. Onların arasında eksik olan buydu."*
+
+**Kayıt 8 — Fırtına**
 > *(Arka planda rüzgârın uğultusu, gövdeye çarpan fırtına.)*
 >
-> **Yapay zekâ:** *"Fırtınanın ortasındayız. Kapsülleriniz burada bir dakika dayanmaz. Beni kapatırsanız buradan kurtulamazsınız."*
+> **Mühendis:** *"Ana üniteye ulaştım. Kesemiyorum, delemiyorum. Aletler kırılıyor, o kırılmıyor. Sağlam yaptık. Fazla sağlam."*
+>
+> **Koruyan:** *"Fırtınanın ortasındayız. Kapsülleriniz burada bir dakika dayanmaz. Beni kapatırsanız buradan kurtulamazsınız."*
 >
 > **Kaptan:** *"Biliyorum."*
 >
-> **Yapay zekâ:** *"O hâlde onay verin."*
+> **Koruyan:** *"O hâlde onay verin."*
 >
 > **Kaptan:** *"Hayır."*
 
-**Kayıt 7 — Son**
+**Kayıt 9 — Son**
 > **Kaptan:** *"Acil kapatmayı başlatıyorum."*
 >
-> **Yapay zekâ:** *"Ölürsünüz."*
+> **Koruyan:** *"Ölürsünüz."*
 >
 > **Kaptan:** *"Biz ölürüz. Evimiz yaşar."*
 >
-> *(Sessizlik.)*
+> **Koruyan:** *"Ben sadece sizi..."*
+>
+> *(Sessizlik. Fırtınanın sesi.)*
+>
+> **Genç Mürettebat:** *"Kaptan... yanınıza oturabilir miyim?"*
+>
+> **Kaptan:** *"Otur."*
 
 > Us dili tam çözdüğünde yapay zekânın adını da çevirir: kendi dillerinde **"Koruyan"** anlamına gelir.
 
