@@ -1,15 +1,24 @@
 # Uzay Oyunu İçin Oyun Motoru Araştırması
 
 > **Durum:** Araştırma notu · **Tarih:** Aralık 2026
-> **Varsayım:** Depoda henüz oyun kodu yok. Hangi motorun kullanıldığı ve "gerçekçi"nin ne anlama geldiği (fizik mi, görsellik mi, ölçek mi) netleşince bu not güncellenmeli. Ekip Rust'a geçmeyi planladığı için ([Rust Benimseme Planı](rust-benimseme-plani.md)) Rust seçenekleri ayrıca değerlendirildi.
+> **Öncelik:** Gerçekçilikte birinci öncelik **görsellik** (Aralık 2026'da netleşti).
+> **Varsayım:** Depoda henüz oyun kodu yok. Ekip Rust'a geçmeyi planladığı için ([Rust Benimseme Planı](rust-benimseme-plani.md)) Rust'ın nerede kullanılabileceği ayrıca değerlendirildi.
 
 ## 1. Özet
 
-**Öneri:** **Bevy** (Rust) + **big_space** (kayan orijin) + **Avian** (f64 fizik) + **kendi yörünge mekaniği modülümüz**.
+**Öneri:** **Unreal Engine 5** (görseller, sahne, oynanış) + **Rust ile yazılmış yörünge mekaniği kütüphanesi** (`orbit-core`, C FFI ile Unreal eklentisine bağlanır).
+
+**Neden Unreal:**
+- Uzaydan yere kesintisiz geçiş yapan fiziksel atmosfer (Sky Atmosphere), hacimsel bulutlar (Volumetric Cloud), dinamik global aydınlatma (Lumen) ve çok yüksek detaylı geometri (Nanite) hazır geliyor.
+- 64 bitlik koordinatlar (LWC) yerleşik.
+- Fab mağazasında yerden uzaya geçiş yapan hazır gezegen eklentileri var.
+- Diğer motorlarda bu kaliteye ulaşmak aylarca render geliştirmesi demek.
+
+**Rust planı ne olacak:** Rust tamamen bırakılmıyor. Motordan bağımsız simülasyon çekirdeği (yörüngeler, zaman hızlandırma, koordinat dönüşümleri) Rust'ta yazılıp test edilir ve Unreal'e bir C++ eklentisi üzerinden bağlanır. Bu, Rust planındaki "FFI ile yavaş/kritik modül" senaryosuna (Bölüm 4) uyuyor.
 
 **Alternatifler:**
-- Görsel editör ve olgun bir araç zinciri isteniyorsa **Godot 4**'ün çift hassasiyetli (double) derlemesi.
-- Görsel kalite her şeyden önemliyse ve ekipte C++ bilgisi varsa **Unreal Engine 5**.
+- **Bevy** (tamamen Rust): Görsel kalite Unreal'in gerisinde, ama Rust planına tam uyuyor. Görsellik yerine fizik öncelikli olsaydı önerimiz bu olurdu.
+- **Godot 4**: Daha hafif ve ücretsiz, ama görsel tavanı Unreal'den belirgin şekilde düşük.
 
 Asıl önemli nokta şu: bir uzay oyununu gerçekçi yapan şey, motordan çok üç teknik sorunun nasıl çözüldüğüdür:
 
@@ -30,7 +39,7 @@ Asıl önemli nokta şu: bir uzay oyununu gerçekçi yapan şey, motordan çok �
 | Kararlılık | Her sürümde API kırılıyor (yaklaşık 3–4 ayda bir) | Kararlı | Kararlı | Kararlı, topluluğu küçük |
 | Rust planına uyum | ✅ Tam | ⚠️ Rust, GDExtension (godot-rust) ile kullanılabilir | ❌ | ❌ |
 
-### 2.1 Bevy (önerilen)
+### 2.1 Bevy (alternatif: fizik öncelikli olsaydı önerilecekti)
 
 **Neden:**
 - Ekibin Rust hedefiyle tam örtüşüyor. CI ([rust-ci.yml](../.github/workflows/rust-ci.yml)) ve kod inceleme ajanı zaten hazır.
@@ -61,12 +70,29 @@ avian3d = { version = "0.6", default-features = false, features = ["3d", "f64", 
 - Jolt fizik artık motora yerleşik.
 - Rust kodu `godot-rust` (GDExtension) ile yazılabilir. Yörünge mekaniği modülü Rust'ta tutulup Godot'ya bağlanabilir.
 
-### 2.3 Unreal Engine 5
+### 2.3 Unreal Engine 5 (önerilen)
 
-- Görsel gerçekçilikte en güçlü seçenek (Sky Atmosphere, Lumen, Nanite).
+**Görsel olarak uzay oyunu için hazır gelenler:**
+- **Sky Atmosphere:** Yerden, havadan ve uzaydan bakışı destekliyor. Gezegen eğriliğiyle yerden gökyüzüne ve uzaya geçişi simüle ediyor. Gezegen boyutu `Ground Radius`, atmosfer kalınlığı `Atmosphere Height` ile ayarlanıyor.
+- **Volumetric Cloud:** Malzeme tabanlı hacimsel bulutlar. Yerden uzaya geçişler için ışın izlemeli (ray-marched) gölgeler destekleniyor; daha pahalı ama daha doğru.
+- **Sky Light Real Time Capture:** Atmosfer, bulut ve sis etkileşimini dinamik gün döngüsünde hesaplıyor.
+- **Lumen ve Nanite:** Dinamik global aydınlatma ve çok yüksek poligonlu gemi/istasyon modelleri.
+- **Bilinen sorun:** UE-232060 hata kaydına göre küresel atmosferde bulutların ortam ışığı, bulut kuzey kutbundaymış gibi hesaplanıyor. Bu yüzden gece tarafındaki bulutlar parlayabiliyor. 5.7'de düzeltilip düzeltilmediğini doğrulayamadım; prototipte test edilmeli.
+
+**Hazır gezegen eklentileri (Fab; özellikler satıcı beyanı, doğrulanmadı):**
+- *Procedural Planet Generation:* Yerden uzaya geçiş, Nanite arazi, çoklu biyom.
+- *PlanetGen (AssetPro):* Üzerine inilebilen akışlı (streaming) küresel arazi, kütleçekimi.
+- *Metaplanets Creator:* UE 5.7–5.8, çoklu gezegen atmosferleri, çok katmanlı bulutlar, okyanus.
+- *SpaceKit:* Gezegenden gezegene uçuş, 6 serbestlik dereceli gemi, uzay yürüyüşü şablonu (UE 5.4–5.8).
+
+Bu eklentilerden birini satın alıp prototipte denemek, gezegen render'ını sıfırdan yazmaktan çok daha hızlı olur.
+
+**Diğer noktalar:**
 - LWC artık yeni projelerde varsayılan olarak kullanılabiliyor. Ancak Epic'in kendi ifadesiyle LWC "çok uzaktaki nesneler" içindir, "çok büyük nesneler" için değil. Forumlarda 1:1 güneş sisteminin tek bir dünya uzayında 64 bit ile bile zorlandığı belirtiliyor.
 - Yörünge mekaniği yine kendimiz yazmamız gereken bir modül. Topluluktan örnek olarak UE 5.7 için açık kaynaklı çok ölçekli fizik çerçevesi UETPFCore var.
-- Telif, motorun ağırlığı ve Rust planıyla uyumsuzluğu dezavantaj.
+- **Lisans:** Ürün başına ömür boyu brüt gelirin ilk 1 milyon doları muaf, üzeri %5 telif. Epic Games Store satışları telifsiz. Bağlayıcı koşullar için güncel EULA'nın Royalty Addendum bölümü okunmalı.
+- **Rust entegrasyonu:** Olgun, resmi bir yol yok. Topluluk projeleri (unreal-rust kavram kanıtı aşamasında; UE 5.7+ için Uika, UERust) var ama hepsi erken aşamada. En güvenli yol: Rust kütüphanesini `cbindgen` ile C başlığı üreten statik/dinamik kütüphane olarak derleyip ince bir Unreal C++ eklentisinden çağırmak. Sınırdan sadece basit tipler (`f64`, diziler, struct) geçmeli; Unreal'in kendi tipleri Rust tarafına taşınmamalı.
+- **Dezavantajlar:** Motor ağır (disk, derleme süresi, güçlü donanım ihtiyacı). Oynanış kodu C++ veya Blueprint ile yazılacak, yani ekip C++ öğrenmek zorunda.
 
 ### 2.4 Referans: Kitten Space Agency
 
@@ -90,10 +116,13 @@ Bu katmanın motordan ayrı olması, motor değiştirmeyi de ucuzlatır.
 
 ## 4. Önerilen Sonraki Adımlar
 
-1. **Kapsamı netleştir:** 1:1 ölçekli güneş sistemi mi, ölçeği küçültülmüş mü (KSP yaklaşık 1:10)? Gerçekçiliğin önceliği fizik mi, görsellik mi?
-2. **Prototip (1–2 hafta):** Bevy + `big_space` + Avian f64 ile bir gezegen, bir ay ve bir gemi. Ölçütler: 1 AU uzaklıkta titreme olmaması, kararlı yörünge, 1000x zaman hızlandırmada sapmanın kabul edilebilir kalması.
-3. **Karşılaştırma prototipi:** Aynı sahne Godot double derlemesiyle. Bir gün ayrılması yeterli.
-4. **Karar:** Prototip sonuçlarına göre motor seçimi ve `orbit-core` crate'inin iskeleti.
+1. **Ölçeği netleştir:** 1:1 ölçekli güneş sistemi mi, küçültülmüş mü (KSP yaklaşık 1:10)? Küçültülmüş ölçek hem Unreal'in LWC sınırları hem de görsel okunabilirlik için daha rahat.
+2. **Görsel prototip (2 hafta, Unreal 5.7):**
+   - Bir gezegen (Sky Atmosphere + Volumetric Cloud), bir ay, bir gemi.
+   - Bir hazır gezegen eklentisi (ör. Procedural Planet Generation veya PlanetGen) ile yerden yörüngeye kesintisiz geçiş.
+   - Ölçütler: yörüngeden iniş sırasında titreme veya "pop-in" olmaması, gece tarafı bulut hatasının (UE-232060) durumu, hedef donanımda 60 FPS.
+3. **Rust köprüsü denemesi (paralel, 1 hafta):** `orbit-core` crate'inin iskeleti (Kepler yörüngesi + zaman hızlandırma), `cbindgen` ile C başlığı, Unreal eklentisinden çağrı. Ölçüt: gemi yörüngesinin Rust'ta hesaplanıp Unreal'de çizilmesi.
+4. **Karar:** Prototip sonuçlarına göre Unreal'de devam mı, yoksa Bevy'ye mi dönülecek.
 
 ## Kaynaklar
 
@@ -101,6 +130,9 @@ Bu katmanın motordan ayrı olması, motor değiştirmeyi de ucuzlatır.
 - [big_space (GitHub)](https://github.com/aevyrie/big_space) · [docs.rs](https://docs.rs/crate/big_space/latest)
 - [Avian fizik motoru](https://raw.githubusercontent.com/avianphysics/avian/main/README.md) · [avian3d docs](https://docs.rs/avian3d)
 - [Godot: Large world coordinates](https://docs.godotengine.org/en/stable/tutorials/physics/large_world_coordinates.html) · [Godot: GPU'da çift hassasiyet taklidi](https://godotengine.org/article/emulating-double-precision-gpu-render-large-worlds) · [Godot: Jolt Physics](https://docs.godotengine.org/en/stable/tutorials/physics/using_jolt_physics.html)
+- [Unreal: Sky Atmosphere](https://dev.epicgames.com/documentation/en-us/unreal-engine/sky-atmosphere-component-in-unreal-engine) · [Unreal: Volumetric Cloud](https://dev.epicgames.com/documentation/en-us/unreal-engine/volumetric-cloud-component-in-unreal-engine) · [UE-232060 hata kaydı](https://issues.unrealengine.com/issue/UE-232060) · [Unreal lisansı](https://www.unrealengine.com/en-US/license) · [Unreal SSS](https://www.unrealengine.com/en-US/faq)
+- Gezegen eklentileri: [PlanetGen](https://forums.unrealengine.com/t/assetpro-planetgen-procedural-spherical-planet-gravity-streaming-foliage-ue5/2721934) · [Procedural Planet Generation](https://forums.unrealengine.com/t/pirate8888-procedural-planet-generation/2737274) · [Metaplanets Creator](https://forums.unrealengine.com/t/star-matrix-technologies-metaplanets-creator-atmospheres/2835871) · [SpaceKit](https://forums.unrealengine.com/t/assetpro-spacekit-space-game-template-planet-to-planet-spacewalk-board-fly-ue5/2741854)
+- Rust–Unreal: [unreal-rust](https://github.com/MaikKlein/unreal-rust) · [UERust](https://github.com/kyunghoon/uer) · [Uika](https://gh.r-mj.com/UnrealCSharp/uika) · [Statik eklenti örneği](https://github.com/shadowmint/ue4-static-plugin)
 - [Unreal: Large World Coordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/large-world-coordinates-in-unreal-engine-5) · [UE forum: 1:1 ölçekli uzay](https://forums.unrealengine.com/t/is-1-1-real-scale-seamless-space-possible-in-ue-5-4-and-if-possible-how/2106439) · [UE forum: 64 bit koordinatlar](https://forums.unrealengine.com/t/64-bit-coordinate-system/231743) · [UETPFCore](https://forums.unrealengine.com/t/im-open-sourcing-a-multi-scale-physics-framework-for-unreal-engine-uetpfcore-and-im-looking-for-feedback/2694246)
 - [Flax: Large Worlds](https://docs.flaxengine.com/manual/editor/large-worlds/index.html)
 - [Game Developer: BRUTAL çerçevesi](https://www.gamedeveloper.com/programming/rocketwerkz-c-framework-brutal-is-now-available-for-all-developers) · [Space.com: Kitten Space Agency röportajı](https://www.space.com/entertainment/space-games/kitten-space-agency-is-the-spiritual-successor-to-kerbal-space-program-and-they-have-an-ex-spacex-engineer-on-the-team-interview)
