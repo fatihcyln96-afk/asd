@@ -66,6 +66,7 @@ Oyuncu oynarken süre ilerler; oyun kapalıyken durur.
 Garajın **sınırlı** sayıda yeri vardır. Oyuncu neyi saklayacağını seçmek zorundadır.
 
 - **Garaj** yuvası geliştirildikçe kapasite artar.
+- **Başlangıç:** 8 nesne. Her Garaj geliştirmesi **+4** yer ekler. *(Ayarlanabilir değerler; oyun testine göre değiştirilecek.)*
 - Yeni teknoloji geldikçe **eski teknoloji atılabilir**: parçalanarak hammaddeye çevrilir ya da tamamen atılır.
 
 Us, kahraman görevdeyken bile garajda çalışmaya devam eder (kıyafet üzerinden bağlı).
@@ -248,8 +249,8 @@ Us, her taramadan, analizden, entegrasyondan ve parçalamadan **Veri** kazanır.
 - [x] Süreler **oyun içi zamanla** (saat/dakika) işler.
 - [x] Garaj kapasitesi **sınırlı**; geliştirilebilir, eski teknoloji atılabilir.
 - [x] Fısıldayan Küre: Veyari'nin kayıt bilgisayarı, hikâye ve dil çözme aracı.
+- [x] Garaj başlangıç kapasitesi 8, her geliştirmede +4 (geçici, ayarlanabilir).
 
 ## 11. Açık Sorular
 
-- [ ] Garajın başlangıç kapasitesi kaç nesne olsun?
 - [x] Us'un "gelişme isteği" Marslıların hikâyesiyle aynalanır (bkz. `hikaye.md`).

@@ -274,4 +274,4 @@ Güneş Sistemi'nde Veyari dışında **başka medeniyet yok**. Ama Güneş Sist
 - [x] Kaplaması Kırlangıç'a entegre edilebilir.
 - [ ] Gemi **neden** uyku modunda ve neden orada? (karar verilecek)
 - [ ] Gemiye içeri girilebilecek mi? Uyanacak mı?
-- [ ] Keşif aracını gönderen medeniyet kim? Hâlâ yaşıyorlar mı?
+- [x] Keşif aracını gönderen medeniyet **bilinmez**; bilinçli olarak muallakta bırakılır.
