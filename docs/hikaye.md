@@ -160,8 +160,8 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 | **Nasıl geldi?** | Şok izleri: büyük patlama ve çarpmalar minerallerde kalıcı "şok" izleri bırakır | Kristalin yapısı aşırı bir basınçla sarsılmış. Mars yüzeyinden **dev bir patlamayla** koparılıp uzaya savrulmuş |
 | **Ne kadar yolda kaldı?** | Kozmik ışın maruziyeti (uzayda geçen süreyi ölçer) | Ay'a çarpmadan önce birkaç milyon yıl uzayda dolaşmış |
 
-> *"Bu kristal, Mars'ın hâlâ mavi olduğu bir zamandan geliyor. Biri onu buraya gönderdi.
-> Ama kendi isteğiyle gelmemiş. Onu koparan şey... çok büyük bir patlamaymış."*
+> *"Bu kristal, Mars'ın hâlâ nehirlerle dolu olduğu bir zamandan geliyor.
+> Kendi isteğiyle gelmemiş. Onu koparan şey... çok büyük bir patlamaymış."*
 
 4. **İlk Geliştirme:** Kristal, Kırlangıç'ın **Enerji Çekirdeği**ne entegre edilir. Gemi ilk kez Ay–Dünya bölgesinin dışına çıkacak gücü kazanır.
    > *"Enerji bütçemiz üç katına çıktı. Mars'a gidebiliriz. Kristal de... sanki eve dönmek istiyor."*

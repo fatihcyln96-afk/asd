@@ -193,14 +193,132 @@ Kokpit. Us geri sayar. Motorlar yanar, gemi yükselir; kamera kasabanın küçü
 
 ---
 
+## Bölüm 1: Ay — "Kristal"
+
+### A1.1 — İlk Adım
+| | |
+|---|---|
+| **Tetikleyici** | Kırlangıç Ay'a iner |
+| **Süre** | ~75 sn |
+| **Mekân / Zaman** | Ay'ın güney kutbu, kraterin kenarı |
+
+**Kamera:** Kırlangıç alçalır; iticilerin kaldırdığı toz bulut gibi süzülmez, havasız ortamda **kavis çizip hemen düşer**.
+Kapak açılır. Ses yok: sadece kahramanın nefesi ve Us. Kahraman ilk adımı atar; kamera ayaktan yukarı, ufka döner.
+Kutupta olduğu için **Dünya ufkun hemen üstünde**, yarısı görünür halde.
+
+**Diyalog:**
+> **Us:** *"Tarihe geçtik bence."*
+>
+> **Kahraman:** *"Kimse bilmeyecek."*
+>
+> **Us:** *"Ben biliyorum. Kaydettim."*
+>
+> *(Kısa sessizlik. Kahraman Dünya'ya bakar.)*
+>
+> **Us:** *"Ama önce şu enerji izine bakalım."*
+
+> **Bilimsel not:** Ay'da hava olmadığı için toz parabolik yörüngeyle düşer ve ses yayılmaz. Güney kutbundan bakıldığında Dünya ufka çok yakın görünür.
+
+**Oyuna dönüş:** Krater kenarında ilk saha keşfi ve ön tarama öğreticisi.
+
+---
+
+### A1.2 — Gölgedeki Işık
+| | |
+|---|---|
+| **Tetikleyici** | Krater dibinde enerji izinin kaynağına ulaşılır |
+| **Süre** | ~60 sn |
+| **Mekân / Zaman** | Sürekli gölgeli kraterin dibi, mutlak karanlık |
+
+**Kamera:** Sadece kask ışıkları. Kaskın arayüzünde sıcaklık: **-230 °C**. Buz kristalleri ışıkta parıldar.
+Us'un tarayıcısı bir noktada kilitlenir. Kahraman alet koluyla buzu ve tozu kazır. Altından **soluk, yavaşça atan bir ışık** sızar.
+Kristal çıkarılır; kahramanın eldiveninde, içinde ışığı tutarak durur.
+
+**Diyalog:**
+> **Us:** *"Dur. Tam altında."*
+>
+> *(Işık ortaya çıkar.)*
+>
+> **Kahraman:** *"Bu ne?"*
+>
+> **Us:** *"Bu doğal bir oluşuma benzemiyor... ama yapay da değil."*
+>
+> **Us:** *"Garaja götürelim."*
+
+> **Bilimsel not:** Ay'ın kutuplarındaki sürekli gölgeli kraterler Güneş Sistemi'nin en soğuk yerlerindendir (-230 °C ve altı) ve su buzu barındırır.
+
+**Oyuna dönüş:** Kristal kargoya alınır; oyuncu gemiye döner.
+
+---
+
+### A1.3 — 3,7 Milyar Yıl
+| | |
+|---|---|
+| **Tetikleyici** | Garajda kristalin analizi tamamlanır |
+| **Süre** | ~90 sn |
+| **Mekân / Zaman** | Kırlangıç'ın garajı |
+
+**Kamera:** Kristal analiz tezgâhında, ışığı yavaşça atıyor. Analiz ekranında sonuçlar **satır satır** açılır; her satırda Us kısa bir cümle söyler.
+Kahraman ekranın önünde, giderek sessizleşir.
+
+**Diyalog:**
+> **Us:** *"Yaşı: yaklaşık 3,7 milyar yıl."*
+>
+> **Us:** *"İçinde gaz kabarcıkları var. Gaz Mars atmosferiyle eşleşiyor. Ama bugünkü Mars'la değil. Çok daha kalın, su buharı dolu."*
+>
+> **Us:** *"Yapısında şok izleri var. Mars yüzeyinden dev bir patlamayla koparılmış."*
+>
+> **Us:** *"Ay'a düşmeden önce birkaç milyon yıl uzayda dolaşmış."*
+>
+> *(Sessizlik.)*
+>
+> **Us:** *"Bu kristal, Mars'ın hâlâ nehirlerle dolu olduğu bir zamandan geliyor. Kendi isteğiyle gelmemiş. Onu koparan şey... çok büyük bir patlamaymış."*
+>
+> **Kahraman:** *"Volkan mı? Göktaşı mı?"*
+>
+> **Us:** *"Bilmiyorum. Ama şok izleri bir göktaşına benzemiyor. Fazla... düzenli."*
+
+> **Not:** Son replik, Bölüm 2'deki patlamanın Veyari'nin deneyi olduğunu sezdiren ilk ipucudur.
+
+**Oyuna dönüş:** Us, kristalin Enerji Çekirdeği'ne entegrasyon yolunu hesaplar; oyuncu "Tak" seçer.
+
+---
+
+### A1.4 — Eve Dönmek İsteyen Taş
+| | |
+|---|---|
+| **Tetikleyici** | Kristal Enerji Çekirdeği'ne takılır |
+| **Süre** | ~75 sn |
+| **Mekân / Zaman** | Kırlangıç'ın kokpiti, Ay yörüngesi |
+
+**Kamera:** Enerji çekirdeğinin ışığı yavaşça **kristalin rengine** döner. Kokpit göstergeleri tek tek yükselir.
+Pencereden Dünya görünür. Kahraman bir süre ona bakar, sonra haritayı açar: kırmızı bir nokta, Mars.
+
+**Diyalog:**
+> **Us:** *"Enerji bütçemiz üç katına çıktı. Mars'a gidebiliriz."*
+>
+> **Kahraman:** *"Ne kadar sürer?"*
+>
+> **Us:** *"Normal bir roketle yedi ay. Bizimle... üç hafta."*
+>
+> *(Kısa sessizlik.)*
+>
+> **Us:** *"Kristal de... sanki eve dönmek istiyor."*
+>
+> **Kahraman:** *"Kırlangıç gibi."*
+>
+> **Us:** *"Kırlangıç gibi."*
+
+> **Not:** A0.5'teki kırlangıç sahnesine gönderme. Mars'a yedi aylık yolculuk süresi gerçek; üç hafta kurgu (kristal enerjisi).
+
+**Oyuna dönüş:** Mars'a yolculuk. Bölüm 2 başlar.
+
+---
+
 ## Diğer Bölümler: Sahne Listesi (taslak, detaylandırılacak)
 
 | Kod | Bölüm | Ad | Tetikleyici |
 |---|---|---|---|
-| A1.1 | Ay | İlk Adım | Ay'a iniş |
-| A1.2 | Ay | Gölgedeki Işık | Kristalin bulunması |
-| A1.3 | Ay | 3,7 Milyar Yıl | Garajdaki analizin tamamlanması |
-| A1.4 | Ay | Eve Dönmek İsteyen Taş | Kristalin entegrasyonu, Mars kararı |
 | A2.1 | Mars | Kızıl Sessizlik | Mars'a varış |
 | A2.2 | Mars | Fazla Düzgün | Girişin bulunması |
 | A2.3 | Mars | Yeraltı Şehri | Şehrin ilk görünüşü |
