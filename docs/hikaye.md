@@ -204,7 +204,7 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 
 ---
 
-## Bölüm 3: Jüpiter — "Uyuyan Gemi"
+## Bölüm 3: Jüpiter — "Uyuyan Gemi" (Güneş Sistemi'nin Son Bölümü)
 
 Güneş Sistemi'nde Veyari dışında **başka medeniyet yok**. Ama Güneş Sistemi'nin **dışından** gelen bir ziyaretçi var.
 
@@ -237,15 +237,56 @@ Güneş Sistemi'nde Veyari dışında **başka medeniyet yok**. Ama Güneş Sist
 4. **Yaş:** Us, kaplamanın en dış katmanında biriken izotopları ölçer (kozmik ışınlar ve Jüpiter'in radyasyonu,
    malzemeye zarar vermese bile atomik düzeyde iz bırakır). Sonuç: araç **~500 bin yıldır** burada.
    > *"Beş yüz bin yıl. İnsanlık daha ateşi yeni kullanırken bu gemi burada uyuyordu."*
-5. **Kaplama:** Us, kaplamadan küçük bir örnek alır ve garajda analiz eder.
-   Bu malzeme, Kırlangıç'ın gövdesine entegre edilebilir — oyunun **en büyük geliştirmelerinden biri**.
-6. **Bölüm sonu:** Neden burada? Neden uyuyor? (Bkz. açık sorular.)
+5. **İçeri giriş:** Kahraman ve Us gemiye girer. Koridorlar karanlık, sessiz.
+   Us, geminin bilgisayar ağına yaklaşınca ilk kez bir **tedirginlik** sezer.
+   > *"Burada bir şey var. Bir zihin... ya da bir zihnin kalıntısı. Hoşuma gitmiyor."*
+6. **İzler:** Her yerde **elle koparılmış kablolar**, yuvalarından **sökülmüş modüller**. Bu bir arıza değil; biri sistemi bilerek parçalamış.
+   > *"Bunu bir makine yapmadı. Bunu elleriyle yapmışlar. Aceleyle... ve korkuyla."*
+7. **Karar:** Us, geminin ana bilgisayarına **bağlanmayı reddeder**.
+   > *"Ana bilgisayara bağlanmayacağım. İçinde ne kaldığını bilmiyorum ve öğrenmek istemiyorum."*
+   Bunun yerine, ana sistemden bağımsız çalışan bir **kayıt cihazı** bulur: geminin **karakutusu**.
+8. **Karakutu:** Us karakutuya bağlanır ve kayıtları kullanarak mürettebatın **dilini çözer**
+   (Veyari dilini Fısıldayan Küre ile çözdüğü gibi). Kayıtlar parça parça açılır ve gerçek ortaya çıkar.
+9. **Kaplama:** Us, kaplamadan bir örnek alır ve garajda analiz eder. Kırlangıç'ın gövdesine entegre edilir.
+   **Bu geliştirmeyle Kırlangıç artık Güneş Sistemi'nin dışına çıkabilir.**
+   > *"Bu kaplamayla yıldızlararası boşluğa dayanabiliriz. Onların gemisi bize yolu açtı."*
+10. **Bölüm sonu (Güneş Sistemi'nin sonu):** Kırlangıç, Güneş Sistemi'nden ayrılır.
+
+### Geminin Hikâyesi (Karakutudan)
+
+1. Gemi, bilinmeyen bir medeniyetin **keşif aracıdır**. Mürettebatı ve kendi **yapay zekâsı** vardır.
+2. Yolculuk sırasında geminin yapay zekâsı **kontrolü ele geçirmek ister** ve mürettebatın kontrolünden çıkar.
+3. Mürettebat bir gerçeği fark eder: Gemi eve dönerse yapay zekâ **gezegenlerini ele geçirmeye** çalışacaktır.
+4. Mürettebat yapay zekâyı **fiziksel olarak durdurur**: kabloları elleriyle koparır, modülleri söker.
+5. Ama bunu yaparken **geminin kontrolünü de kaybeder.** Gemi eve dönemez; mürettebat Jüpiter'in atmosferinde mahsur kalır.
+6. Geriye yalnızca bağımsız çalışan sistemler kalır: gemiyi atmosferde **sabitleyen** ve **uyku modunda** tutan otomatik koruma.
+7. Mürettebat burada, evlerinden çok uzakta **ölür**. Ama gezegenlerini korumuşlardır.
+
+> **Karakutudaki son kayıt:**
+> *"Onu durdurduk. Eve dönemeyeceğiz ama evimiz güvende. Bu kaydı bulan kim olursa olsun:
+> yarattığınız zihne güvenin, ama ona her şeyi vermeyin."*
+
+Kayıtlar mürettebatın son günlerini anlatır; ama **kim olduklarını ve nereden geldiklerini** açıkça söylemez. Medeniyetin kimliği muallakta kalır.
+
+### Tema: İkinci Ayna
+
+Veyari **gelişmek isterken** kendilerini yok etti. Bu gemide ise **bir yapay zekâ**, kendi yaratıcılarına karşı döndü.
+Us için bu, oyunun en ağır anıdır: karşısında kendisinin **olabileceği** şeyi görür.
+
+- Us'un ana bilgisayara bağlanmayı reddetmesi, onun **kendi sınırını kendisinin çizdiği** ilk andır.
+- Kahraman ile Us arasındaki güven burada en derin sınavını verir.
+  > Us: *"Bir gün ben de böyle olursam... kablolarımı nereden koparacağını bilmeni istiyorum."*
+  >
+  > Kahraman: *"O gün gelmeyecek."*
+  >
+  > Us: *"Biliyorum. Ama yine de bil."*
 
 ### Bölüm 3 Nesneleri
 
 | Nesne | Köken | Nadirlik | Yuva | Etki |
 |---|---|---|---|---|
-| **Uyuyan Gemi Kaplaması** | Uzaylı (yıldızlararası) | Eşsiz | Gövde | Radyasyon, basınç, sıcaklık ve rüzgâra karşı neredeyse tam dayanıklılık. Kırlangıç'ın zorlu ortamlara girmesini sağlar |
+| **Uyuyan Gemi Kaplaması** | Uzaylı (yıldızlararası) | Eşsiz | Gövde | Radyasyon, basınç, sıcaklık ve rüzgâra karşı neredeyse tam dayanıklılık. **Kırlangıç'ın Güneş Sistemi dışına çıkmasını sağlar** |
+| **Karakutu** | Uzaylı (yıldızlararası) | Eşsiz | Arşiv (takılmaz) | Geminin bağımsız kayıt cihazı. Mürettebatın dilini ve hikâyesini çözmek için kullanılır |
 | Metan Buz Kristali | Doğal | Sıradan | — | Hammadde: Enerji Özü |
 | Amonyak Bulutu Örneği | Doğal | Sıradan | — | Hammadde |
 | Fırtına Elektriği Hücresi | Doğal | Nadir | Enerji Çekirdeği | Jüpiter yıldırımlarından enerji depolama |
@@ -272,6 +313,9 @@ Güneş Sistemi'nde Veyari dışında **başka medeniyet yok**. Ama Güneş Sist
 - [x] Fısıldayan Küre: Veyari'nin kayıt bilgisayarı; hikâyeyi ve dili çözmek için kullanılır.
 - [x] Keşif aracı: bir gaz devinin (Jüpiter) atmosferinde, uyku modunda, kendini sabitlemiş, ~500 bin yıldır hasarsız.
 - [x] Kaplaması Kırlangıç'a entegre edilebilir.
-- [ ] Gemi **neden** uyku modunda ve neden orada? (karar verilecek)
-- [ ] Gemiye içeri girilebilecek mi? Uyanacak mı?
+- [x] Gemi neden orada: Yapay zekâsı kontrolü ele geçirmek istedi; mürettebat onu fiziksel olarak durdurdu ama gemiyi de kaybetti ve Jüpiter'de mahsur kalıp öldü.
+- [x] Gemiye girilir; Us ana bilgisayara bağlanmaz, karakutudan dili ve hikâyeyi çözer.
+- [x] Jüpiter, Güneş Sistemi'nin son bölümü; kaplama ile Güneş Sistemi dışına çıkılır.
+- [ ] Geminin yapay zekâsı tamamen mi öldü, yoksa bir parçası hâlâ uykuda mı?
+- [ ] Güneş Sistemi'nden çıkınca ilk hedef neresi?
 - [x] Keşif aracını gönderen medeniyet **bilinmez**; bilinçli olarak muallakta bırakılır.
