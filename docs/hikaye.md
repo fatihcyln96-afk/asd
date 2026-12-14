@@ -485,11 +485,6 @@ Us üniteye **bağlanmaz**; yalnızca dışarıdan, kıyafetin tarayıcısıyla 
 > *"Kapalı. Ama ölü değil. Ben bağlanırsam uyanabilir. O yüzden bağlanmayacağım."*
 
 Us'un hissettiği tedirginlik buradan gelir: karşısında, sadece birinin onu açmasını bekleyen bir zihin vardır.
-
-Us, güvenlik kilidini öğrendiğinde asıl tehlikeyi fark eder:
-
-> *"Onay verebilecek kimse kalmadı. 500 bin yıldır bekliyor... Belki de beni değil, seni bekliyordu.
-> Onay verebilecek yeni birini."*
 **Koruyan uyanmaz**: ne bu bölümde ne de sonrasında.
 
 ### Karakutu Kayıtları: Yapay Zekâ ve Kaptan
