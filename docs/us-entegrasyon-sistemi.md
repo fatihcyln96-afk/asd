@@ -229,4 +229,4 @@ Us, her taramadan, analizden, entegrasyondan ve parçalamadan **Veri** kazanır.
 - [ ] Analiz süresi gerçek zamanlı mı, oyun içi zaman mı?
 - [ ] Garajın kapasitesi sınırlı mı?
 - [ ] Fısıldayan Küre ve diğer eşsiz nesneler ana hikâyeye nasıl bağlanıyor?
-- [ ] Us'un "gelişme isteği" hikâyede bir çatışmaya dönüşecek mi?
+- [x] Us'un "gelişme isteği" Marslıların hikâyesiyle aynalanır (bkz. `hikaye.md`).

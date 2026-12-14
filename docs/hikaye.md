@@ -10,7 +10,7 @@ jeologların **Noachian** dediği çağa denk gelir.
 | ~4,5 milyar | Güneş Sistemi, Dünya ve Ay oluşur | — |
 | ~4,1–3,7 milyar | **Mars ılık ve ıslak:** nehirler, göller, belki bir okyanus, kalın atmosfer | **Mars medeniyeti yükselir** |
 | ~4,0–3,9 milyar | Mars'ın manyetik alanı söner; güneş rüzgârı atmosferi aşındırmaya başlar | Marslılar gezegenlerinin öldüğünü fark eder, **yeraltına iner** |
-| **~3,7 milyar** | Dünya'da bilinen en eski yaşam izleri | **Büyük Patlama:** Marslı medeniyet **tamamen yok olur**. Kristal uzaya savrulur |
+| **~3,7 milyar** | Dünya'da bilinen en eski yaşam izleri | **Büyük Patlama:** Manyetik alanı yeniden başlatma deneyi kontrolden çıkar. Marslı medeniyet **tamamen yok olur**, kristal uzaya savrulur |
 | ~3,7 milyar (+ birkaç milyon yıl) | Mars'tan kopan kayalar uzayda milyonlarca yıl dolaşabilir | Kristal Güneş çevresinde dolaşır, sonunda **Ay'a çakılır** |
 | ~3,7–3,0 milyar | Mars kurur ve soğur (Hesperian çağı) | Yeraltı şehirleri boş ve sessiz kalır |
 | Bugün | Mars soğuk, kuru, ince atmosferli | Kalıntılar kayaların altında bekler |
@@ -21,6 +21,32 @@ jeologların **Noachian** dediği çağa denk gelir.
 
 > **Kristal bu kadar zaman nasıl sağlam kaldı?** Ay'da hava, su ve rüzgâr yoktur; aşınma neredeyse sıfırdır.
 > Gölgede kalan bir kraterin dibinde, toz katmanlarının altında milyarlarca yıl korunabilir.
+
+---
+
+## Büyük Patlama: Ne Oldu?
+
+1. Mars'ın manyetik alanı söner. Güneş rüzgârı atmosferi yavaş yavaş söker; su kaybolur, yüzey radyasyona açık kalır.
+2. Marslılar yeraltındaki lav tüplerine sığınır. Ama bu sadece zaman kazandırır, gezegen ölmeye devam eder.
+3. Son umut: **Kristal enerjisi.** Marslılar kristallerin içinde muazzam enerji depolayabildiklerini keşfetmiştir.
+   Bu enerjiyle gezegenin manyetik alanını **yeniden başlatmayı** denerler.
+4. Deney kontrolden çıkar. Ortaya çıkan patlama şehirleri yıkar, Mars yüzeyinden kayaları ve kristalleri uzaya savurur.
+   **Medeniyet tamamen yok olur.**
+5. Savrulan kristallerden biri, milyonlarca yıl sonra Ay'a düşer. Milyarlarca yıl sonra kahraman ve Us onu bulur.
+
+### Tema: Ayna
+
+Marslılar **daha iyisini yapmak isterken** her şeyi kaybetti. Us'un tek amacı da **gelişmek, daha iyi olmak.**
+Ve felakete yol açan kristal artık Kırlangıç'ın enerji çekirdeğinde.
+
+- Us, Mars'ta gerçeği öğrendiğinde ilk kez **tereddüt** eder.
+  > *"Onlar da gelişmek istiyordu. Benim gibi. Peki ben nerede durmam gerektiğini bilecek miyim?"*
+- Kahraman ile Us'un dostluğu burada sınanır: Us'un gelişme isteğini dengeleyen şey, kahramana duyduğu bağdır.
+- Oyunun derin sorusu: **Gelişmenin sınırı var mı? Kim belirler?**
+
+> **Bilimsel not:** Mars'ın manyetik alanının sönmesi ve atmosferini kaybetmesi gerçektir.
+> Bir gezegenin manyetik alanını yapay olarak yeniden başlatmak bugün tamamen kurgudur; ancak bilim insanları
+> Mars'ı korumak için yapay manyetik kalkan fikirlerini ciddi olarak tartışmaktadır.
 
 ---
 
@@ -115,6 +141,8 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
    Marslılar, manyetik alan sönüp atmosfer incelince radyasyondan korunmak için yerin altına inmiş.
 5. **Patlama alanı:** Şehrin bir bölümü çökmüş, kayalar erimiş ve camlaşmış. Duvarlarda kristalle aynı şok izleri var.
    > *"Kristal buradan koptu. Patlamanın merkezi burası."*
+   Merkezde devasa, yarısı erimiş bir yapı durur: Marslıların **manyetik alan motoru**. İçindeki kristal yuvalarından biri boştur.
+   > *"Bu boşluk... bizim kristalimizin şekli."*
 6. **İlk medeniyet:** Marslılar. ~3,7 milyar yıl önce **tamamen yok olmuşlar**. Geride kimse, hiçbir canlı iz kalmamış.
    > *"Gezegenleri ölürken yerin altına sığınmışlar. Sonra bir patlama... ve hepsi bitmiş."*
 
@@ -151,6 +179,7 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 - [ ] Dünya'daki insanlar ve hükümetler kahramanın yaptıklarından haberdar olacak mı?
 - [x] Kristal Mars'tan **bir patlamayla** savrulup Ay'a ulaştı.
 - [x] Marslı medeniyet **tamamen yok oldu**.
-- [ ] Patlamanın sebebi ne? (Öneri: gezegeni kurtarmak için yaptıkları kristal enerji deneyi kontrolden çıktı)
+- [x] Patlamanın sebebi: Marslıların manyetik alanı kristal enerjisiyle yeniden başlatma deneyi kontrolden çıktı.
+- [x] Us'un gelişme isteği, Marslıların hikâyesiyle aynalanır (bkz. "Tema: Ayna").
 - [ ] Dünya'daki yaşamın başlangıcıyla bağlantı kurulacak mı?
 - [ ] Marslıların kendi dillerindeki adı ne? (Us yazıtları çözünce öğrenilebilir)
