@@ -1,0 +1,105 @@
+# Hikâye Taslağı: Ay ve Mars (Bölüm 1–2)
+
+## Bilimsel Zaman Çizelgesi
+
+Oyunun tarihleri gerçek bilimsel verilere dayanır. "Mars bir zamanlar Dünya gibiydi" dönemi,
+jeologların **Noachian** dediği çağa denk gelir.
+
+| Zaman (yıl önce) | Gerçek bilim | Oyundaki karşılığı |
+|---|---|---|
+| ~4,5 milyar | Güneş Sistemi, Dünya ve Ay oluşur | — |
+| ~4,1–3,7 milyar | **Mars ılık ve ıslak:** nehirler, göller, belki bir okyanus, kalın atmosfer | **Mars medeniyeti yükselir** |
+| ~4,0–3,9 milyar | Mars'ın manyetik alanı söner; güneş rüzgârı atmosferi aşındırmaya başlar | Marslılar gezegenlerinin öldüğünü fark eder, **yeraltına iner** |
+| **~3,7 milyar** | Dünya'da bilinen en eski yaşam izleri | **Kristal Mars'tan fırlatılır**, Ay'a çakılır |
+| ~3,7–3,0 milyar | Mars kurur ve soğur (Hesperian çağı) | Yeraltı şehirleri sessizleşir — medeniyet yok olur |
+| Bugün | Mars soğuk, kuru, ince atmosferli | Kalıntılar kayaların altında bekler |
+| Oyunun zamanı | — | Kahraman, Us ve Kırlangıç Ay'dadır |
+
+> **Neden 3,7 milyar yıl?** Mars'ın Dünya'ya benzediği son dönem bu. Aynı zamanda Dünya'da yaşamın
+> başladığı döneme denk geliyor — bu tesadüf, ileride hikâyede büyük bir soru işareti olabilir.
+
+> **Kristal bu kadar zaman nasıl sağlam kaldı?** Ay'da hava, su ve rüzgâr yoktur; aşınma neredeyse sıfırdır.
+> Gölgede kalan bir kraterin dibinde, toz katmanlarının altında milyarlarca yıl korunabilir.
+
+---
+
+## Bölüm 1: Ay — "Kristal"
+
+### Mekân
+Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli gölgeli bir krater**.
+(Gerçekte bu kraterler buz barındırır ve insanlığın Ay'a dönüş hedefidir.)
+
+### Akış
+1. **Tanıtım:** Kahraman Kırlangıç ile Ay'da rutin bir görevdedir. Oyuncu Us'u, kıyafeti ve temel toplamayı öğrenir.
+2. **Keşif:** Krater dibinde Us'un tarayıcısı tuhaf bir sinyal yakalar. Buzun ve tozun altından ışığı içinde tutan bir kristal çıkar.
+   > *"Bu doğal bir oluşuma benzemiyor... ama yapay da değil. Garaja götürelim."*
+3. **Garaj – Analiz:** Us kristali katman katman inceler. (Oyuncu analiz ekranında sonuçların tek tek açılmasını izler.)
+
+### Us'un Analizi
+
+| Adım | Yöntem (gerçek bilim) | Sonuç |
+|---|---|---|
+| **Yaş** | Radyometrik tarihleme (izotopların bozunma hızı) | Kristal ~**3,7 milyar** yıl önce oluşmuş |
+| **Ay'a ne zaman geldi?** | Çarpma kraterinin tarihlenmesi + kozmik ışın maruziyeti | Aynı dönemde, uzaydan gelip **Ay'a çakılmış** |
+| **Nereden geldi?** | İçindeki minik gaz kabarcıkları. Mars'tan gelen gerçek göktaşları da böyle tanınır: içlerinde hapsolmuş gaz, Mars atmosferiyle birebir eşleşir | Gaz, **genç Mars'ın** atmosferiyle eşleşiyor. Ama bugünkü Mars'ınkiyle değil: çok daha kalın, su buharı dolu |
+| **Nasıl geldi?** | Yörünge geri hesaplaması | Bir çarpmayla rastgele savrulmamış. **Fırlatılmış.** Hedefi büyük ihtimalle Dünya'ymış, Ay'a isabet etmiş |
+
+> *"Bu kristal, Mars'ın hâlâ mavi olduğu bir zamandan geliyor. Biri onu buraya gönderdi.
+> Ve bence hedefi biz değildik... Dünya'ydı."*
+
+4. **İlk Geliştirme:** Kristal, Kırlangıç'ın **Enerji Çekirdeği**ne entegre edilir. Gemi ilk kez Ay–Dünya bölgesinin dışına çıkacak gücü kazanır.
+   > *"Enerji bütçemiz üç katına çıktı. Mars'a gidebiliriz. Kristal de... sanki eve dönmek istiyor."*
+5. **Bölüm sonu:** Kırlangıç Mars'a doğru yola çıkar.
+
+---
+
+## Bölüm 2: Mars — "Yeraltı Şehirleri"
+
+### Mekân
+**Tharsis bölgesi**, dev volkanların yamaçları. Gerçek Mars'ta burada **lav tüplerine açılan çöküntü delikleri**
+(yeraltı mağaralarının "çatı pencereleri") vardır. Marslılar şehirlerini bu doğal tüplerin içine kurmuştur.
+
+### Akış
+1. **Varış:** Mars yüzeyi kızıl, soğuk ve ölü. Us eski nehir yataklarını ve kurumuş göl havzalarını gösterir.
+   > *"Burada bir zamanlar su akıyordu. Bir okyanus belki."*
+2. **Giriş:** Kristal, yaklaştıkça hafifçe parlamaya başlar ve onları bir volkan yamacına yönlendirir.
+   Doğal görünen bir mağara ağzının yanında **fazla düzgün**, küçük bir giriş bulunur.
+   > *"Bu kenarlar çok düzgün. Doğa böyle kesmez."*
+3. **Mağara:** Dar bir geçit, sonra devasa bir lav tüpü. Duvarlarda kristale benzeyen damarlar.
+4. **Şehir:** Tüpün içinde kayaya oyulmuş **yeraltı şehirleri** açılır. Sessiz, karanlık, tozla örtülü.
+   Marslılar, manyetik alan sönüp atmosfer incelince radyasyondan korunmak için yerin altına inmiş.
+5. **İlk medeniyet:** Marslılar. Görünüşe göre **milyarlarca yıl önce** yok olmuşlar.
+   > *"Gezegenleri ölürken yerin altına sığınmışlar. Yetmemiş... gibi görünüyor."*
+
+### Toplanabilecek Nesne Örnekleri (Bölüm 2)
+
+| Nesne | Köken | Not |
+|---|---|---|
+| Marslı Işık Damarı | Uzaylı | Kristalin akrabası, enerji yuvası |
+| Radyasyon Örtüsü Parçası | Uzaylı | Şehirleri koruyan kalkan teknolojisi |
+| Kurumuş Göl Tuzu | Doğal | Hammadde, eski Mars suyunun izleri |
+| Lav Tüpü Bazaltı | Doğal | Gövde onarım hammaddesi |
+| Marslı Yazıt Tableti | Uzaylı | Us Seviye 5'te (Çözümleme) okunabilir. Hikâye ipucu |
+
+---
+
+## Gerçek mi, Kurgu mu?
+
+| Gerçek bilim | Kurgu |
+|---|---|
+| Mars ~3,7–4,1 milyar yıl önce ılık ve ıslaktı | Mars'ta bir medeniyet vardı |
+| Mars manyetik alanını kaybetti, atmosferi güneş rüzgârıyla aşındı | Marslılar bu yüzden yeraltına indi |
+| Mars'ta lav tüpleri ve mağara girişleri var | İçlerinde şehirler var |
+| Mars'tan kopan göktaşları Dünya'ya ulaşıyor; içlerindeki gazla tanınıyorlar | Kristal fırlatılmış bir nesne |
+| Ay'ın kutuplarında sürekli gölgede kalan, buzlu kraterler var | Kristal orada saklı |
+| Dünya'da yaşam ~3,7 milyar yıl önce başladı | İkisi arasında bir bağ var mı? (açık soru) |
+
+---
+
+## Açık Sorular
+
+- [ ] Oyun hangi yılda geçiyor? (Ay'da kalıcı üsler olan yakın gelecek önerilir, ör. 2080'ler)
+- [ ] Kristal neden Dünya'ya gönderildi? Bir mesaj mı, bir tohum mu, bir yardım çağrısı mı?
+- [ ] Marslılar gerçekten tamamen yok mu oldular, yoksa başka bir yere mi gittiler?
+- [ ] Dünya'daki yaşamın başlangıcıyla bağlantı kurulacak mı?
+- [ ] Marslıların kendi dillerindeki adı ne? (Us yazıtları çözünce öğrenilebilir)
