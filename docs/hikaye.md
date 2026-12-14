@@ -231,13 +231,16 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 ### Senaryo
 
 Us, Fısıldayan Küre'yi çözmeye devam eder ve Veyari'nin komşu gezegeni yıllarca **izlediğini** öğrenir.
-Bilim insanlarına göre Venüs'te bir zamanlar okyanuslar olmuş olabilir; sera etkisi kontrolden çıkınca kaynayıp yok olmuştur.
-Veyari bunu bir uyarı olarak görmüştür.
+Veyari'nin gördüğü Venüs'te sığ denizler vardı, ama gezegen ısınıyordu: Güneş her çağda biraz daha parlıyordu.
+Veyari, Venüs'ün bir gün kaynayıp öleceğini **hesaplamış** ve bunu bir uyarı olarak görmüştü. Bugünkü Venüs, tahminlerinin doğru çıktığını gösterir.
 
 > *"Mars soğuyarak öldü. Venüs ısınarak. Gezegenler de ölüyormuş."*
 
 Oynanış açısından bu bölüm, Kırlangıç'a ilk kez **atmosferde uçmayı ve havada asılı kalmayı** öğretir.
-Bu yetenek Jüpiter için zorunludur.
+Bu yetenek Jüpiter için zorunludur (oyuncu bunu henüz bilmez).
+
+**Bölüm sonu:** Yüzey inişi, kalkanın yetersiz olduğunu gösterir. Us, Mars'taki Radyasyon Örtüsü'nü çalıştırmak için
+çok miktarda metal gerektiğini hesaplar: *"Bir gezegenin kalbi kadar."* Hedef: **Psyche**.
 
 ### Görevler
 
@@ -245,7 +248,7 @@ Bu yetenek Jüpiter için zorunludur.
 |---|---|---|---|
 | 3.1 | **Bulutların Üstünde** | Kırlangıç'ı atmosfer moduna geçir, 55 km'de havada asılı kal | Motor: atmosfer uçuşu |
 | 3.2 | **Asit Yağmuru** | Asit bulutlarından örnek topla, kıyafetin koruma katmanını geliştir | Koruma Katmanı: asit dayanımı |
-| 3.3 | **Kayıp Okyanus** | Yüzeye kısa bir iniş yap; sınırlı süre içinde eski kayalardan örnek al | Hikâye: Venüs'ün eski okyanus izleri |
+| 3.3 | **Kayıp Okyanus** | Yüzeye kısa bir iniş yap; sınırlı süre içinde geminin örnek koluyla eski kayalardan örnek al (kahraman gemiden çıkmaz) | Hikâye: Venüs'ün eski okyanus izleri |
 | 3.4 | **Küre'nin Uyarısı** | Garajda Küre'nin Venüs kayıtlarını çöz | Hikâye + Us Veri |
 
 > **3.3 için not:** Gerçekte Venüs yüzeyine inen Sovyet Venera sondaları en fazla ~2 saat dayanabildi.
@@ -274,7 +277,8 @@ Bir zamanlar oluşmakta olan bir gezegenin **açıkta kalmış çekirdeği** ola
 
 ### Senaryo
 
-Jüpiter'in radyasyonuna dayanacak bir kalkan için çok miktarda metal gerekir. Psyche bunun için en iyi yer.
+Venüs, Kırlangıç'ın kalkanının yetersiz olduğunu gösterdi. Mars'tan alınan Veyari Radyasyon Örtüsü'nü çalıştırmak için çok miktarda metal gerekir.
+Psyche bunun için en iyi yer. (Bu kalkan ileride Jüpiter için de şart olacaktır; oyuncu bunu henüz bilmez.)
 Ama bu kadar metal Us'a da bir fırsat sunar: kendini **on kat büyütebilir**.
 Us'un gelişme isteğinin karanlık tarafı burada ilk kez görünür.
 

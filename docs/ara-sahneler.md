@@ -472,12 +472,123 @@ sonra **tek tek Türkçeye** dönmeye başlar.
 
 ---
 
+## Bölüm 3: Venüs — "Kızgın Kardeş"
+
+### A3.1 — Bulutların İçine
+| | |
+|---|---|
+| **Tetikleyici** | Kırlangıç Venüs atmosferine girer |
+| **Süre** | ~75 sn |
+| **Mekân / Zaman** | Venüs bulutları, ~55 km yükseklik |
+
+**Kamera:** Gemi sarımsı, kalın bulutlara dalar; dışarısı bir anda bembeyaz olur. Kırlangıç sarsılır, motorlar atmosfer moduna geçer
+ve gemi ilk kez **havada asılı** kalır. Kokpit göstergesinde: *Dış basınç: 1 bar — Dış sıcaklık: 27 °C*.
+Camda ince damlalar belirir ve cam hafifçe buğulanır.
+
+**Diyalog:**
+> **Us:** *"Garip. Dışarısı neredeyse Dünya gibi. Basınç, sıcaklık... hepsi."*
+>
+> **Kahraman:** *"Neredeyse."*
+>
+> **Us:** *"Sadece yağmur sülfürik asit."*
+>
+> *(Bulutlar hızla akar.)*
+>
+> **Us:** *"Bu bulutlar gezegenin çevresini dört günde dolanıyor. Gezegenin kendisi ise tek bir turu 243 günde atıyor."*
+
+> **Bilimsel not:** Venüs'te 50–55 km yükseklikteki koşullar Dünya'ya yakındır. Üst atmosfer gezegenin çevresini yaklaşık 4 günde dolanır
+> ("süper dönüş"); Venüs'ün kendi dönüşü ise 243 Dünya günüdür.
+
+**Oyuna dönüş:** Atmosfer uçuşu öğreticisi (Görev 3.1) ve asit örneği toplama (Görev 3.2).
+
+---
+
+### A3.2 — Dokuz Dakika
+| | |
+|---|---|
+| **Tetikleyici** | Yüzeye iniş başlar (Görev 3.3) |
+| **Süre** | ~60 sn (ardından geri sayımlı oynanış) |
+| **Mekân / Zaman** | Venüs yüzeyi, tessera bölgesi |
+
+**Kamera:** Bulutların altına inildikçe her şey **turuncuya** boğulur. Ufuk bükülmüş gibi görünür; hava o kadar yoğun ki ışık kırılır.
+Kırlangıç yere değer. Gövdeden metal inlemeleri. Ekranın köşesinde bir geri sayım başlar.
+
+**Diyalog:**
+> **Us:** *"Dışarısı 460 derece. Basınç Dünya'nın doksan katı. Okyanusun bir kilometre dibinde gibi."*
+>
+> **Kahraman:** *"Ne kadar dayanırız?"*
+>
+> **Us:** *"Buraya inen ilk sondalar en fazla iki saat dayandı. Biz... dokuz dakika."*
+>
+> **Us:** *"Örnek kolunu açıyorum. Kayaları seç, gerisini ben hallederim."*
+
+**Oyuna dönüş:** Geri sayımlı görev: geminin örnek koluyla Tessera Kayası toplanır. Süre dolmadan kalkış yapılmalıdır
+(başarısızlık yoktur: süre dolarsa Us otomatik kalkış yapar, toplanan kadar örnekle).
+
+> **Not:** Kahraman gemiden çıkmaz; hiçbir kıyafet bu koşullara dayanamaz. Örnekler geminin kolu ile alınır.
+
+---
+
+### A3.3 — Kızgın Kardeş
+| | |
+|---|---|
+| **Tetikleyici** | Garajda Küre'nin Venüs kaydı çözülür (Görev 3.4) |
+| **Süre** | ~90 sn |
+| **Mekân / Zaman** | Kırlangıç'ın garajı |
+
+**Kamera:** Küre'nin üzerinde ışık desenleri, ardından bir **görüntü**: Veyari'nin gözlem kayıtlarından Venüs. Bugünkü gibi bembeyaz değil;
+bulutların arasından yer yer koyu, **su gibi parlayan** lekeler görünür. Görüntünün altında Veyari sembolleri, Us'un çevirisiyle.
+
+**Diyalog:**
+> **Us (Veyari kaydını çevirerek):** *"'Kardeşimiz ısınıyor. Güneş her çağda biraz daha parlıyor. Bir gün suları kaynayacak ve o da ölecek.'"*
+>
+> *(Görüntü bugünkü Venüs'e geçer: beyaz, kör, kızgın.)*
+>
+> **Us:** *"Tahmin etmişler. Ve tahminleri doğru çıkmış."*
+>
+> **Kahraman:** *"Kendi gezegenleri ölürken komşularını mı izliyorlardı?"*
+>
+> **Us:** *"Belki de ölmenin başka bir yolunu görmek için. Mars soğuyarak öldü. Venüs ısınarak. Gezegenler de ölüyormuş."*
+
+> **Bilimsel not:** Güneş zamanla parlaklaşır; bu, Venüs'teki kontrolden çıkan sera etkisinin nedenlerinden biri olarak görülür.
+> Venüs'te bir zamanlar okyanus olup olmadığı tartışmalıdır: bazı modeller uzun süre okyanus barındırmış olabileceğini,
+> bazı çalışmalar ise hiç olmadığını öne sürer. Oyunda Veyari'nin gördüğü sığ denizler bu hipotezlerden birine dayanır.
+
+**Oyuna dönüş:** Venüs'ten ayrılış hazırlığı.
+
+---
+
+### A3.4 — Bir Gezegenin Kalbi Kadar
+| | |
+|---|---|
+| **Tetikleyici** | Venüs'ün görevleri tamamlanır |
+| **Süre** | ~60 sn |
+| **Mekân / Zaman** | Kırlangıç'ın kokpiti, Venüs yörüngesi |
+
+**Kamera:** Kokpitte, A3.2'deki inişin hasar raporu. Kalkan değerleri kırmızı. Us, Mars'tan alınan Radyasyon Örtüsü Parçası'nın
+şemasını açar; şemanın ortasında büyük, boş bir çekirdek.
+
+**Diyalog:**
+> **Us:** *"Dokuz dakika. Kalkanımız bundan fazlasına yetmiyor. Yetmeyecek de."*
+>
+> **Us:** *"Veyari'nin örtüsünü çalıştırabilirim. Ama çekirdeği için çok metal lazım. Çok."*
+>
+> **Kahraman:** *"Ne kadar?"*
+>
+> **Us:** *"Bir gezegenin kalbi kadar."*
+>
+> *(Ekranda asteroit kuşağı açılır; bir nokta büyür.)*
+>
+> **Us:** *"Asteroit kuşağında, neredeyse tamamı metal olan bir dünya var. Adı Psyche."*
+
+**Oyuna dönüş:** Hedef: Psyche. Bölüm 4 başlar.
+
+---
+
 ## Diğer Bölümler: Sahne Listesi (taslak, detaylandırılacak)
 
 | Kod | Bölüm | Ad | Tetikleyici |
 |---|---|---|---|
-| A3.1 | Venüs | Bulutların İçine | Atmosfere giriş |
-| A3.2 | Venüs | Kızgın Kardeş | Küre'nin Venüs kaydının çözülmesi |
 | A4.1 | Psyche | Demir Kalp | Psyche'ye varış |
 | A4.2 | Psyche | Yetecek Kadar | Us'un seçimi |
 | A4.3 | Psyche | Nabız | Sinyalin yakalanması |
