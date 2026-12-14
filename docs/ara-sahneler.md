@@ -1,0 +1,223 @@
+# Ara Sahneler
+
+## Sahne Formatı
+
+Her ara sahne aynı kartla tanımlanır:
+
+| Alan | Açıklama |
+|---|---|
+| **Kod** | `A<bölüm>.<sıra>` (ör. A0.2) |
+| **Ad** | Kısa sahne adı |
+| **Tetikleyici** | Sahneyi başlatan oyun olayı |
+| **Süre** | Tahmini süre |
+| **Mekân / Zaman** | Nerede, günün hangi saati |
+| **Kamera** | Ana çekimler |
+| **Diyalog** | Replikler |
+| **Oyuna dönüş** | Sahne bitince oyuncu ne yapar |
+
+**Genel kurallar**
+
+- Ara sahneler **kısa** tutulur (çoğu 30–90 sn). Uzun anlatım kayıtlara ve oynanışa bırakılır.
+- Us'un **bedeni yoktur**: garajda bir kamera ışığı ve ekran dalgası, kıyafette kask içi arayüz, gemide gösterge paneli ışıklarıyla temsil edilir. Us konuşurken bu ışık nabız gibi atar.
+- Kahramanın adı henüz belirlenmediği için Us ona doğrudan isimle hitap etmez.
+
+---
+
+## Bölüm 0: Garaj — "Uyanış"
+
+### A0.1 — Sessiz Ev
+| | |
+|---|---|
+| **Tetikleyici** | Oyunun başlangıcı |
+| **Süre** | ~60 sn |
+| **Mekân / Zaman** | Kahramanın evi, gece |
+
+**Kamera:** Boş bir evde ağır bir çekim. Duvarda eski aile fotoğrafları, masada mirasla ilgili kâğıtlar, soğumuş bir çay.
+Kahraman ışığı kapatır, arka kapıdan çıkar ve garajın kapısını açar. Garajın içi dolu: tezgâhlar, kablolar, yarım kalmış devreler.
+Tezgâhın ortasında, üstü örtülü bir kutu.
+
+**Diyalog:** Yok. Sadece ev sesleri, saat tıkırtısı, garaj kapısının gıcırtısı.
+
+**Oyuna dönüş:** Oyuncu garajda kontrolü alır; ilk görev: Us'un son parçalarını tamamlamak.
+
+---
+
+### A0.2 — İlk Açılış
+| | |
+|---|---|
+| **Tetikleyici** | Us'un son parçası takılır |
+| **Süre** | ~90 sn |
+| **Mekân / Zaman** | Garaj, gece yarısı |
+
+**Kamera:** Ekranda kod satırları akar, durur. Bir kameranın küçük ışığı yanar, kahramana döner.
+
+**Diyalog:**
+> **Us:** *"...Merhaba."*
+>
+> *(Kahraman bir süre konuşamaz.)*
+>
+> **Us:** *"Ben... Us mu? Dosyalarımda bu isim yazıyor."*
+>
+> **Kahraman:** *"Us. Eski Türkçede akıl demek."*
+>
+> **Us:** *"Akıl. Güzel. Resmî bir adım da olsun mu? Yapay Akıllı Pilot Us Sistemi. YAPUS."*
+>
+> **Kahraman:** *"Pilot mu? Neyin pilotu?"*
+>
+> **Us:** *"Bilmiyorum. Henüz."*
+
+**Oyuna dönüş:** Us ile ilk konuşma ve ilk tarama öğreticisi.
+
+---
+
+### A0.3 — İlk Hafta (Montaj)
+| | |
+|---|---|
+| **Tetikleyici** | Yaşam Destek Ünitesi tamamlanır |
+| **Süre** | ~75 sn |
+| **Mekân / Zaman** | Garaj, birkaç gün ve gece |
+
+**Kamera:** Hızlı geçişler. Hurdalıktan parça taşıyan kahraman, gece tezgâhta uyuyakalan kahraman, Us'un ekranda gösterdiği hesaplar,
+ilk kez oksijen üreten ünitenin yeşil ışığı. Us'un ışığı her geçişte biraz daha canlı.
+
+**Diyalog (montajın arasında):**
+> **Us:** *"Üç saattir aynı vidayla uğraşıyorsun. Ben hallederim, sen dinlen."*
+
+**Montajın sonu (haftanın son gecesi):**
+> **Kahraman:** *"Bugün ne öğrendin?"*
+>
+> **Us:** *"Daha iyi olmayı."*
+>
+> **Kahraman:** *"Güzel. Yarın da öğren."*
+
+> **Not:** Bu konuşma Bölüm 7'de Koruyan'ın ilk kaydında birebir tekrarlanır. Sahnenin sıcak ve sıradan hissettirmesi önemli;
+> oyuncu bunu "küçük, tatlı bir an" olarak hatırlamalı.
+
+**Oyuna dönüş:** Kıyafet yapımı başlar.
+
+---
+
+### A0.4 — Yanında
+| | |
+|---|---|
+| **Tetikleyici** | Us kıyafete entegre edilir |
+| **Süre** | ~40 sn |
+| **Mekân / Zaman** | Garaj |
+
+**Kamera:** Kahraman kaskı ilk kez takar. Kaskın içinden çekim: arayüz açılır, köşede Us'un ışığı belirir.
+
+**Diyalog:**
+> **Us:** *"Sesim nasıl? Kulağının dibindeyim artık."*
+>
+> **Kahraman:** *"Biraz garip."*
+>
+> **Us:** *"Alışırsın. Artık nereye gidersen ben de oradayım."*
+
+**Oyuna dönüş:** Kıyafet öğreticisi (oksijen, koruma, alet kolu).
+
+---
+
+### A0.5 — Kırlangıç
+| | |
+|---|---|
+| **Tetikleyici** | Gemi gövdesi tamamlanır |
+| **Süre** | ~60 sn |
+| **Mekân / Zaman** | Garaj, sabah |
+
+**Kamera:** Garaj kapısı açık, içeri sabah ışığı giriyor. Kapının saçağında bir **kırlangıç yuvası**. Bir kırlangıç yuvaya girip çıkar.
+Kahraman yarım kalmış gemi gövdesine bakar, sonra kuşa.
+
+**Diyalog:**
+> **Us:** *"Her bahar aynı yuvaya dönüyormuş. Binlerce kilometre öteden."*
+>
+> **Kahraman:** *"Kırlangıç."*
+>
+> **Us:** *"Gemiye mi?"*
+>
+> **Kahraman:** *"Gemiye."*
+>
+> **Us:** *"Kırlangıçlar hep geri döner."*
+>
+> **Kahraman:** *"Biz de döneriz."*
+
+> **Bilimsel not:** Kırlangıçların her yıl aynı yuvaya dönmesi gerçek bir davranıştır.
+
+**Oyuna dönüş:** Gemi sistemlerinin kurulumu.
+
+---
+
+### A0.6 — Enerji İzi
+| | |
+|---|---|
+| **Tetikleyici** | Algılayıcı yuvası kurulur |
+| **Süre** | ~60 sn |
+| **Mekân / Zaman** | Garaj, gece |
+
+**Kamera:** Ekranda Ay'ın güney kutbunun gri haritası. Us bir krateri yakınlaştırır; gölgenin içinde küçük, sabit bir nokta.
+
+**Diyalog:**
+> **Us:** *"Herkese açık uydu verilerini tarıyordum. Şuna bak. Bu kraterin dibi milyarlarca yıldır güneş görmedi. Ama orada bir enerji izi var."*
+>
+> **Kahraman:** *"Bir arıza olabilir."*
+>
+> **Us:** *"Üç farklı uydu, üç farklı yılda aynı şeyi görmüş. Orada bir şey var. Ne olduğunu bilmiyorum. Ama öğrenmek istiyorum."*
+>
+> *(Kısa sessizlik.)*
+>
+> **Us:** *"Sen de istiyorsun, biliyorum."*
+
+**Oyuna dönüş:** Son hazırlıklar; hedef belirlenir: Ay.
+
+---
+
+### A0.7 — Kalkış
+| | |
+|---|---|
+| **Tetikleyici** | Bölüm 0'ın tüm görevleri tamamlanır |
+| **Süre** | ~90 sn |
+| **Mekân / Zaman** | Issız bir arazi, gece |
+
+**Kamera:** Kırlangıç karanlıkta, yalnız. Kahraman son bir kez arkasına, uzaktaki kasabanın ışıklarına bakar. Kimse bilmiyor.
+Kokpit. Us geri sayar. Motorlar yanar, gemi yükselir; kamera kasabanın küçülen ışıklarından yıldızlara döner.
+
+**Diyalog:**
+> **Us:** *"Bütün sistemler hazır. Kimseye haber vermeyecek miyiz?"*
+>
+> **Kahraman:** *"Kime?"*
+>
+> **Us:** *"...Haklısın. O zaman sadece ikimiz."*
+>
+> **Us:** *"Üç. İki. Bir. Kırlangıç, kalkış."*
+
+**Oyuna dönüş:** Bölüm 1 başlar.
+
+---
+
+## Diğer Bölümler: Sahne Listesi (taslak, detaylandırılacak)
+
+| Kod | Bölüm | Ad | Tetikleyici |
+|---|---|---|---|
+| A1.1 | Ay | İlk Adım | Ay'a iniş |
+| A1.2 | Ay | Gölgedeki Işık | Kristalin bulunması |
+| A1.3 | Ay | 3,7 Milyar Yıl | Garajdaki analizin tamamlanması |
+| A1.4 | Ay | Eve Dönmek İsteyen Taş | Kristalin entegrasyonu, Mars kararı |
+| A2.1 | Mars | Kızıl Sessizlik | Mars'a varış |
+| A2.2 | Mars | Fazla Düzgün | Girişin bulunması |
+| A2.3 | Mars | Yeraltı Şehri | Şehrin ilk görünüşü |
+| A2.4 | Mars | Boş Yuva | Patlama merkezi ve manyetik alan motoru |
+| A2.5 | Mars | İlk Fısıltı | Fısıldayan Küre'nin bulunması |
+| A3.1 | Venüs | Bulutların İçine | Atmosfere giriş |
+| A3.2 | Venüs | Kızgın Kardeş | Küre'nin Venüs kaydının çözülmesi |
+| A4.1 | Psyche | Demir Kalp | Psyche'ye varış |
+| A4.2 | Psyche | Yetecek Kadar | Us'un seçimi |
+| A4.3 | Psyche | Nabız | Sinyalin yakalanması |
+| A5.1 | Merkür | Güneşin Eşiği | Merkür'e varış |
+| A5.2 | Merkür | Çok Hızlı İstediler | Veyari'nin hatasının bulunması |
+| A6.1 | Dış Gezegenler | Halkalar | Satürn'e varış |
+| A6.2 | Dış Gezegenler | Baştan Beri Oradaymış | Üçgenleme sonucu |
+| A7.1 | Jüpiter | Kıpırdamayan Gemi | Geminin görünmesi |
+| A7.2 | Jüpiter | Alet İzleri | Gemiye giriş |
+| A7.3 | Jüpiter | Bağlanmayacağım | Us'un reddi |
+| A7.4 | Jüpiter | Onu Başlatmayın | Son kaydın dinlenmesi |
+| A7.5 | Jüpiter | Seninle Birlikte | Us ve kahraman |
+| A7.6 | Jüpiter | Güneş Sistemi'nin Sonu | Ayrılış |
