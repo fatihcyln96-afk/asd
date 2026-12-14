@@ -10,8 +10,9 @@ jeologların **Noachian** dediği çağa denk gelir.
 | ~4,5 milyar | Güneş Sistemi, Dünya ve Ay oluşur | — |
 | ~4,1–3,7 milyar | **Mars ılık ve ıslak:** nehirler, göller, belki bir okyanus, kalın atmosfer | **Mars medeniyeti yükselir** |
 | ~4,0–3,9 milyar | Mars'ın manyetik alanı söner; güneş rüzgârı atmosferi aşındırmaya başlar | Marslılar gezegenlerinin öldüğünü fark eder, **yeraltına iner** |
-| **~3,7 milyar** | Dünya'da bilinen en eski yaşam izleri | **Kristal Mars'tan fırlatılır**, Ay'a çakılır |
-| ~3,7–3,0 milyar | Mars kurur ve soğur (Hesperian çağı) | Yeraltı şehirleri sessizleşir — medeniyet yok olur |
+| **~3,7 milyar** | Dünya'da bilinen en eski yaşam izleri | **Büyük Patlama:** Marslı medeniyet **tamamen yok olur**. Kristal uzaya savrulur |
+| ~3,7 milyar (+ birkaç milyon yıl) | Mars'tan kopan kayalar uzayda milyonlarca yıl dolaşabilir | Kristal Güneş çevresinde dolaşır, sonunda **Ay'a çakılır** |
+| ~3,7–3,0 milyar | Mars kurur ve soğur (Hesperian çağı) | Yeraltı şehirleri boş ve sessiz kalır |
 | Bugün | Mars soğuk, kuru, ince atmosferli | Kalıntılar kayaların altında bekler |
 | **Günümüz** | İnsanlık henüz Ay'da kalıcı üs kurmadı, Mars'a insan gitmedi | Kahraman garajında Us'u yapar. Birlikte Kırlangıç'ı inşa edip Ay'a ilk kez giderler |
 
@@ -85,10 +86,11 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 | **Yaş** | Radyometrik tarihleme (izotopların bozunma hızı) | Kristal ~**3,7 milyar** yıl önce oluşmuş |
 | **Ay'a ne zaman geldi?** | Çarpma kraterinin tarihlenmesi + kozmik ışın maruziyeti | Aynı dönemde, uzaydan gelip **Ay'a çakılmış** |
 | **Nereden geldi?** | İçindeki minik gaz kabarcıkları. Mars'tan gelen gerçek göktaşları da böyle tanınır: içlerinde hapsolmuş gaz, Mars atmosferiyle birebir eşleşir | Gaz, **genç Mars'ın** atmosferiyle eşleşiyor. Ama bugünkü Mars'ınkiyle değil: çok daha kalın, su buharı dolu |
-| **Nasıl geldi?** | Yörünge geri hesaplaması | Bir çarpmayla rastgele savrulmamış. **Fırlatılmış.** Hedefi büyük ihtimalle Dünya'ymış, Ay'a isabet etmiş |
+| **Nasıl geldi?** | Şok izleri: büyük patlama ve çarpmalar minerallerde kalıcı "şok" izleri bırakır | Kristalin yapısı aşırı bir basınçla sarsılmış. Mars yüzeyinden **dev bir patlamayla** koparılıp uzaya savrulmuş |
+| **Ne kadar yolda kaldı?** | Kozmik ışın maruziyeti (uzayda geçen süreyi ölçer) | Ay'a çarpmadan önce birkaç milyon yıl uzayda dolaşmış |
 
 > *"Bu kristal, Mars'ın hâlâ mavi olduğu bir zamandan geliyor. Biri onu buraya gönderdi.
-> Ve bence hedefi biz değildik... Dünya'ydı."*
+> Ama kendi isteğiyle gelmemiş. Onu koparan şey... çok büyük bir patlamaymış."*
 
 4. **İlk Geliştirme:** Kristal, Kırlangıç'ın **Enerji Çekirdeği**ne entegre edilir. Gemi ilk kez Ay–Dünya bölgesinin dışına çıkacak gücü kazanır.
    > *"Enerji bütçemiz üç katına çıktı. Mars'a gidebiliriz. Kristal de... sanki eve dönmek istiyor."*
@@ -111,8 +113,10 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 3. **Mağara:** Dar bir geçit, sonra devasa bir lav tüpü. Duvarlarda kristale benzeyen damarlar.
 4. **Şehir:** Tüpün içinde kayaya oyulmuş **yeraltı şehirleri** açılır. Sessiz, karanlık, tozla örtülü.
    Marslılar, manyetik alan sönüp atmosfer incelince radyasyondan korunmak için yerin altına inmiş.
-5. **İlk medeniyet:** Marslılar. Görünüşe göre **milyarlarca yıl önce** yok olmuşlar.
-   > *"Gezegenleri ölürken yerin altına sığınmışlar. Yetmemiş... gibi görünüyor."*
+5. **Patlama alanı:** Şehrin bir bölümü çökmüş, kayalar erimiş ve camlaşmış. Duvarlarda kristalle aynı şok izleri var.
+   > *"Kristal buradan koptu. Patlamanın merkezi burası."*
+6. **İlk medeniyet:** Marslılar. ~3,7 milyar yıl önce **tamamen yok olmuşlar**. Geride kimse, hiçbir canlı iz kalmamış.
+   > *"Gezegenleri ölürken yerin altına sığınmışlar. Sonra bir patlama... ve hepsi bitmiş."*
 
 ### Toplanabilecek Nesne Örnekleri (Bölüm 2)
 
@@ -133,7 +137,8 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 | Mars ~3,7–4,1 milyar yıl önce ılık ve ıslaktı | Mars'ta bir medeniyet vardı |
 | Mars manyetik alanını kaybetti, atmosferi güneş rüzgârıyla aşındı | Marslılar bu yüzden yeraltına indi |
 | Mars'ta lav tüpleri ve mağara girişleri var | İçlerinde şehirler var |
-| Mars'tan kopan göktaşları Dünya'ya ulaşıyor; içlerindeki gazla tanınıyorlar | Kristal fırlatılmış bir nesne |
+| Mars'tan kopan göktaşları Dünya'ya ulaşıyor; içlerindeki gazla tanınıyorlar | Kristal, bir patlamayla savrulmuş Marslı teknolojisi |
+| Patlama ve çarpmalar minerallerde şok izi bırakır | Patlamanın kaynağı Marslılar |
 | Ay'ın kutuplarında sürekli gölgede kalan, buzlu kraterler var | Kristal orada saklı |
 | Dünya'da yaşam ~3,7 milyar yıl önce başladı | İkisi arasında bir bağ var mı? (açık soru) |
 
@@ -144,7 +149,8 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 - [x] Oyun **günümüzde** geçiyor; Dünya'daki garajda başlıyor.
 - [ ] Kahramanın kimliği: adı, mesleği, neden uzaya gitmek istiyor?
 - [ ] Dünya'daki insanlar ve hükümetler kahramanın yaptıklarından haberdar olacak mı?
-- [ ] Kristal neden Dünya'ya gönderildi? Bir mesaj mı, bir tohum mu, bir yardım çağrısı mı?
-- [ ] Marslılar gerçekten tamamen yok mu oldular, yoksa başka bir yere mi gittiler?
+- [x] Kristal Mars'tan **bir patlamayla** savrulup Ay'a ulaştı.
+- [x] Marslı medeniyet **tamamen yok oldu**.
+- [ ] Patlamanın sebebi ne? (Öneri: gezegeni kurtarmak için yaptıkları kristal enerji deneyi kontrolden çıktı)
 - [ ] Dünya'daki yaşamın başlangıcıyla bağlantı kurulacak mı?
 - [ ] Marslıların kendi dillerindeki adı ne? (Us yazıtları çözünce öğrenilebilir)
