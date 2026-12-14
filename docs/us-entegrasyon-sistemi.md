@@ -9,54 +9,87 @@
 - **Tek amacı:** Gelişmek, daha iyi olmak
 - **Kişiliği:** Meraklı, analitik, sadık; yeni bir parça bulduğunda hafif heyecanlanır
 
+### Tasarım İlkeleri
+
+- **Savaş yok.** Oyun keşif, toplama ve geliştirme üzerine kurulu. Tehlikeler çevreseldir (meteor, radyasyon, fırtına, oksijen).
+- **Başarısız entegrasyon yok.** Us her nesne için mutlaka bir yol bulur; değişen tek şey yolun **süresi** ve **gereksinimleri**dir.
+- **Entegrasyon garajda yapılır.** Nesne bulunduğu yerde takılmaz.
+
 ---
 
 ## 2. Temel Döngü
 
 ```
-BUL → TARA → HESAPLA → KARAR → UYGULA → GELİŞ
+BUL → TOPLA → GARAJ → HESAPLA → YOL BUL → TAK → GELİŞ
 ```
 
 | Adım | Kim yapar | Ne olur |
 |---|---|---|
 | **Bul** | Kahraman | Uzayda, enkazda, gezegende nesne bulunur |
-| **Tara** | Us (kıyafet) | Nesnenin türü, nadirliği, durumu belirlenir |
-| **Hesapla** | Us | Hangi sisteme takılabilir, uyum %, enerji maliyeti, kazanç |
-| **Karar** | Oyuncu | Entegre et / Parçala / Sakla / Bırak |
-| **Uygula** | Us + Kırlangıç | Entegrasyon yapılır (süre + başarı şansı) |
-| **Geliş** | Us | Us deneyim (Veri) kazanır, yeni yetenekler açılır |
+| **Topla** | Kahraman + Us (kıyafet) | Us ön tarama yapar (tür, köken, nadirlik). Nesne alet koluyla alınıp kargoya konur |
+| **Garaj** | Kırlangıç | Nesne garaja aktarılır |
+| **Hesapla** | Us | Detaylı analiz: hangi yuvaya uyar, ne kazandırır, ne kadar enerji ister |
+| **Yol Bul** | Us | Entegrasyon yolu çıkarılır: süre, gereken hammadde, gereken Us seviyesi |
+| **Tak** | Oyuncu onaylar, Us uygular | Nesne yuvaya takılır |
+| **Geliş** | Us | Us Veri kazanır, yeni yetenekler açılır |
 
-> Us her zaman bir **öneri** sunar, son kararı oyuncu verir.
+> Sahada Us sadece **ön tarama** yapar: *"Bu ilginç. Garaja götürürsek ne olduğunu çözebilirim."*
 
 ---
 
-## 3. Takılabilecek Yerler (Yuvalar)
+## 3. Garaj
+
+Kırlangıç'ın içinde Us'un "atölyesi". Toplanan tüm nesneler burada bekler.
+
+- **Analiz Tezgâhı:** Us nesneyi inceler. Her nesnenin bir **analiz süresi** vardır (nadir ve uzaylı nesneler daha uzun sürer).
+- **Entegrasyon Kuyruğu:** Yolu bulunmuş nesneler sıraya girer. Oyuncu sırayı değiştirebilir.
+- **Hammadde Deposu:** Parçalanan nesnelerden gelen malzemeler.
+- **Gemi / Kıyafet Görünümü:** Takılı parçalar ve boş yuvalar.
+
+Us, kahraman görevdeyken bile garajda çalışmaya devam eder (kıyafet üzerinden bağlı).
+
+> *"Sen dışarıdayken Fısıldayan Küre'nin yüzeyini çözdüm. Döndüğünde konuşalım."*
+
+---
+
+## 4. Takılabilecek Yerler (Yuvalar)
 
 ### Kırlangıç (Gemi)
 
 | Sistem | Etkilediği şey |
 |---|---|
-| **Motor** | Hız, manevra |
-| **Kalkan** | Hasar emme, yenilenme hızı |
-| **Gövde** | Can, dayanıklılık |
+| **Motor** | Hız, manevra, menzil |
+| **Kalkan** | Meteor, radyasyon ve fırtınalara karşı koruma |
+| **Gövde** | Dayanıklılık |
 | **Enerji Çekirdeği** | Toplam enerji bütçesi |
 | **Algılayıcı** | Tarama menzili, gizli nesneleri görme |
 | **Kargo** | Taşıma kapasitesi |
-| **Yaşam Destek** | Mürettebat / kıyafet oksijen dolumu |
+| **Yaşam Destek** | Kıyafet oksijen dolumu, gemi içi yaşam |
+| **Garaj** | Analiz hızı, aynı anda incelenebilen nesne sayısı |
 
 ### Uzay Kıyafeti
 
 | Sistem | Etkilediği şey |
 |---|---|
 | **Oksijen Ünitesi** | Gemi dışında kalma süresi |
-| **Zırh** | Hasar direnci |
+| **Koruma Katmanı** | Sıcaklık, radyasyon, basınç direnci |
 | **İtki (Jetpack)** | Hareket, sıfır yerçekiminde hız |
-| **Tarayıcı** | Us'un tarama gücü ve menzili |
-| **Alet Kolu** | Kesme, sökme, kilit açma |
+| **Tarayıcı** | Us'un sahadaki ön tarama gücü ve menzili |
+| **Alet Kolu** | Kesme, sökme, kilit açma, nesne toplama |
 
 ---
 
-## 4. Nesneler
+## 5. Nesneler
+
+Her nesnenin iki özelliği vardır: **Köken** ve **Nadirlik**.
+
+### Köken
+
+| Köken | Nereden gelir | Özellik |
+|---|---|---|
+| **Enkaz** | Terk edilmiş gemiler, istasyonlar, sondalar | Kolay anlaşılır, hızlı analiz |
+| **Uzaylı** | Kayıp ya da yaşayan uzaylı medeniyetlerin kalıntıları | Us'un önce **çözümlemesi** gerekir. Güçlü ve yeni yetenekler açar |
+| **Doğal** | Gezegenler, asteroitler, bulutsular; doğal oluşan madde (kristal, mineral, gaz, organik doku) | Çoğunlukla hammadde ya da güç kaynağı. Nadir olanlar eşsiz özellikler taşır |
 
 ### Nadirlik
 
@@ -66,109 +99,132 @@ BUL → TARA → HESAPLA → KARAR → UYGULA → GELİŞ
 | Sıradan | Beyaz | Küçük geliştirme |
 | Nadir | Mavi | Orta geliştirme + ek özellik |
 | Efsane | Mor | Büyük geliştirme, yeni yetenek açar |
-| **Yabancı** | Altın | Bilinmeyen teknoloji — Us önce **çözümlemeli** |
+| Eşsiz | Altın | Oyunda tek bir tane bulunur, hikâyeye bağlıdır |
 
 ### Durum
-Her nesnenin bir **sağlamlık %**'si vardır. Hasarlı nesne daha az kazanç verir ama Us geliştikçe onarabilir.
+
+Her nesnenin bir **sağlamlık %**'si vardır. Hasarlı nesne de takılabilir; sadece entegrasyon yolu daha uzun olur ya da önce onarılması gerekir.
 
 ### Örnek Nesneler
 
-| Nesne | Nadirlik | Yuva | Etki | Enerji |
-|---|---|---|---|---|
-| Plazma Kondansatörü | Nadir | Motor | Hız +%12 | -3 |
-| Paslı Gövde Plakası | Sıradan | Gövde | Can +50 | 0 |
-| Kristal Kalkan Çekirdeği | Efsane | Kalkan | Kalkan +%40, yansıtma | -6 |
-| Eski Sonda Gözü | Nadir | Algılayıcı | Menzil +%25 | -2 |
-| Mikro Füzyon Hücresi | Efsane | Enerji Çekirdeği | Enerji +10 | +10 |
-| Sıkıştırılmış Oksijen Tankı | Sıradan | Oksijen Ünitesi | Süre +60 sn | 0 |
-| Manyetik Tutucu | Nadir | Alet Kolu | Uzaktan nesne çekme | -1 |
-| Fısıldayan Küre | Yabancı | ? | Çözümlenince ortaya çıkar | ? |
+| Nesne | Köken | Nadirlik | Yuva | Etki | Enerji |
+|---|---|---|---|---|---|
+| Plazma Kondansatörü | Enkaz | Nadir | Motor | Hız +%12 | -3 |
+| Paslı Gövde Plakası | Enkaz | Sıradan | Gövde | Dayanıklılık +50 | 0 |
+| Eski Sonda Gözü | Enkaz | Nadir | Algılayıcı | Menzil +%25 | -2 |
+| Sıkıştırılmış Oksijen Tankı | Enkaz | Sıradan | Oksijen Ünitesi | Süre +60 sn | 0 |
+| Kristal Kalkan Çekirdeği | Uzaylı | Efsane | Kalkan | Koruma +%40, radyasyonu yansıtır | -6 |
+| Fısıldayan Küre | Uzaylı | Eşsiz | ? | Çözümlenince ortaya çıkar | ? |
+| Canlı Gövde Dokusu | Uzaylı | Efsane | Gövde | Kendini zamanla onarır | -2 |
+| Yıldız Tozu Kristali | Doğal | Nadir | Enerji Çekirdeği | Enerji +6 | +6 |
+| Bulutsu Gazı | Doğal | Sıradan | — | Hammadde: Enerji Özü | — |
+| Akışkan Metal Damlası | Doğal | Efsane | Koruma Katmanı | Basınca uyum sağlar | -1 |
 
 ---
 
-## 5. Us'un Hesaplaması
+## 6. Us'un Hesaplaması: Entegrasyon Yolu
 
-Us her nesne için bir **Uyum Skoru** hesaplar:
+Başarısızlık olmadığı için Us bir **başarı şansı** değil, bir **yol** hesaplar.
 
 ```
-Uyum = Temel Uyum (nesne ↔ yuva)
-     × Sağlamlık %
-     × Us Seviye Çarpanı
+Entegrasyon Yolu = Analiz Süresi
+                 + Gereken Hammadde
+                 + Gereken Us Seviyesi (varsa)
 ```
 
-- **%80+** → Sorunsuz entegrasyon
-- **%50–79** → Başarı şansı var, başarısız olursa nesne hasar alır
-- **%50 altı** → Us uyarır: *"Önermiyorum. Önce gelişmem gerek."*
+**Uyum Skoru** artık yolun ne kadar **kolay** olduğunu gösterir:
+
+| Uyum | Anlamı | Us'un yorumu |
+|---|---|---|
+| **%80+** | Doğrudan takılır | *"Hazır. Hemen takabilirim."* |
+| **%50–79** | Ek hammadde veya süre gerekir | *"Uyumlu hale getirmek için 3 Metal ve biraz zaman lazım."* |
+| **%50 altı** | Us'un önce gelişmesi gerekir | *"Bu nesneyi anlamak için henüz yeterli değilim. Ama olacağım."* |
+
+> %50 altındaki nesneler kaybolmaz; garajda bekler. Us seviye atladığında yolu otomatik açılır.
 
 ### Enerji Bütçesi
-Kırlangıç'ın sınırlı enerjisi vardır. Her takılan parça enerji harcar (veya üretir).
-Bu sayede oyuncu **her şeyi takamaz, seçim yapmak zorunda kalır.**
 
-> *"Kristal Kalkan'ı takarsak enerji bütçesi aşılıyor. Algılayıcıyı sökmemi ister misin?"*
+Kırlangıç'ın sınırlı enerjisi vardır. Her takılan parça enerji harcar (veya üretir).
+Böylece oyuncu **her şeyi aynı anda takamaz, seçim yapar.** Sökülen parça kaybolmaz, garaja döner.
+
+> *"Kristal Kalkan'ı takarsak enerji bütçesi aşılıyor. Algılayıcıyı garaja almamı ister misin?"*
 
 ---
 
-## 6. Oyuncunun Seçenekleri
+## 7. Oyuncunun Seçenekleri (Garajda)
 
 | Seçenek | Sonuç |
 |---|---|
-| **Entegre et** | Nesne bir yuvaya takılır, eski parça kargoya gider |
-| **Parçala** | Hammadde (Metal, Kristal, Enerji Özü, Yabancı Doku) kazanılır |
-| **Sakla** | Kargoya konur, sonra karar verilir |
-| **Bırak** | Nesne yerinde kalır |
-
-**Hammaddeler** onarım ve Us'un **sentez** yeteneği için kullanılır.
+| **Tak** | Nesne yuvaya takılır, eski parça garaja döner |
+| **Parçala** | Hammadde kazanılır (Metal, Kristal, Enerji Özü, Uzaylı Doku) |
+| **Beklet** | Garajda kalır, sonra karar verilir |
+| **Sentezle** | (Us Seviye 4+) İki nesne birleştirilip yeni nesne üretilir |
 
 ---
 
-## 7. Us'un Gelişimi
+## 8. Us'un Gelişimi
 
-Us, her taramadan, entegrasyondan ve parçalamadan **Veri** kazanır. Veri biriktikçe seviye atlar.
+Us, her taramadan, analizden, entegrasyondan ve parçalamadan **Veri** kazanır.
+**Uzaylı** ve **doğal nadir** nesneler çok daha fazla Veri verir.
 
 | Seviye | Ad | Açılan Yetenek |
 |---|---|---|
-| 1 | **Uyanış** | Temel tarama, sıradan nesneleri entegre etme |
-| 2 | **Algı** | Nadir nesneler, tarama menzili artar |
+| 1 | **Uyanış** | Ön tarama, enkaz nesnelerini entegre etme |
+| 2 | **Algı** | Tarama menzili artar, doğal maddeleri tanıma |
 | 3 | **Onarım** | Hasarlı nesneleri hammaddeyle onarma |
 | 4 | **Sentez** | İki nesneyi birleştirip yeni nesne üretme |
-| 5 | **Çözümleme** | Yabancı teknolojiyi anlama |
-| 6 | **Öngörü** | Tehlikeleri önceden sezme, savaşta taktik önerisi |
+| 5 | **Çözümleme** | Uzaylı teknolojiyi anlama, uzaylı yazıtları okuma |
+| 6 | **Öngörü** | Meteor, radyasyon ve fırtınaları önceden sezme |
 | 7 | **Bütünleşme** | Kırlangıç ve kıyafetle tam uyum — gizli son yetenek |
 
 > Seviye atladığında: *"Yeni veri işlendi. Dünden daha iyiyim."*
 
-### Sentez Örneği
-`Plazma Kondansatörü + Eski Sonda Gözü → Plazma Radarı`
-(Motor gücünü kullanarak çok uzun menzilli tarama)
+### Sentez Örnekleri
+
+- `Plazma Kondansatörü + Eski Sonda Gözü → Plazma Radarı` (çok uzun menzilli tarama)
+- `Yıldız Tozu Kristali + Kristal Kalkan Çekirdeği → Işık Kalkanı` (enerji harcamadan koruma)
+- `Akışkan Metal Damlası + Paslı Gövde Plakası → Yaşayan Gövde` (kendini onaran gövde)
 
 ---
 
-## 8. Arayüz Örneği (Tarama Ekranı)
+## 9. Arayüz Örneği (Garaj Analiz Ekranı)
 
 ```
-┌─────────────────────────────────────────┐
-│ US  ▸ TARAMA TAMAMLANDI                 │
-├─────────────────────────────────────────┤
-│ Nesne     : Plazma Kondansatörü  [NADİR]│
-│ Sağlamlık : %86                         │
-│ Yuva      : Kırlangıç ▸ Motor           │
-│ Etki      : Hız +%12                    │
-│ Enerji    : -3   (Kalan: 7 / 20)        │
-│ Uyum      : %91  ✔                      │
-├─────────────────────────────────────────┤
-│ "Bunu takarsak daha hızlı oluruz.       │
-│  Ben de bir şey öğrenirim."             │
-├─────────────────────────────────────────┤
-│ [Entegre Et] [Parçala] [Sakla] [Bırak]  │
-└─────────────────────────────────────────┘
+┌─────────────────────────────────────────────┐
+│ US  ▸ GARAJ ▸ ANALİZ TAMAMLANDI             │
+├─────────────────────────────────────────────┤
+│ Nesne     : Kristal Kalkan Çekirdeği        │
+│ Köken     : UZAYLI         Nadirlik: EFSANE │
+│ Sağlamlık : %72                             │
+│ Yuva      : Kırlangıç ▸ Kalkan              │
+│ Etki      : Koruma +%40, radyasyon yansıtma │
+│ Enerji    : -6   (Kalan: 4 / 20)  ⚠          │
+├─────────────────────────────────────────────┤
+│ ENTEGRASYON YOLU                Uyum: %64   │
+│  • Süre      : 2 saat                       │
+│  • Hammadde  : 2 Kristal, 1 Uzaylı Doku  ✔  │
+│  • Us Seviye : 2 / gerekli 2             ✔  │
+├─────────────────────────────────────────────┤
+│ "Bu yapıyı kim yaptıysa, bizden çok ileri.  │
+│  Ondan öğreneceğim çok şey var."            │
+├─────────────────────────────────────────────┤
+│ [Tak]  [Parçala]  [Beklet]  [Sentezle]      │
+└─────────────────────────────────────────────┘
 ```
 
 ---
 
-## 9. Açık Sorular
+## 10. Kararlar
 
-- [ ] Entegrasyon anında mı olsun, yoksa gemiye dönünce mi?
-- [ ] Başarısız entegrasyonun cezası ne kadar sert olsun?
-- [ ] Silah sistemi olacak mı? (Savaş var mı?)
+- [x] Entegrasyon **garajda** yapılır: nesne gelir, Us hesaplar, yol bulur, sonra takılır.
+- [x] **Başarısız entegrasyon yok.** Sadece süre / hammadde / Us seviyesi gereksinimi var.
+- [x] **Savaş ve silah sistemi yok.** Tehlikeler çevreseldir.
+- [x] Özel nesnelerin kaynağı: **uzaylı medeniyetler** ve **doğal oluşan maddeler**.
+
+## 11. Açık Sorular
+
+- [ ] Uzaylı medeniyetler kim? Kaç tane? Hâlâ yaşıyorlar mı, yoksa kayıp mı?
+- [ ] Analiz süresi gerçek zamanlı mı, oyun içi zaman mı?
+- [ ] Garajın kapasitesi sınırlı mı?
+- [ ] Fısıldayan Küre ve diğer eşsiz nesneler ana hikâyeye nasıl bağlanıyor?
 - [ ] Us'un "gelişme isteği" hikâyede bir çatışmaya dönüşecek mi?
-- [ ] Yabancı teknolojinin kaynağı kim / ne?
