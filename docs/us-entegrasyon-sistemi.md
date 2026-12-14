@@ -5,7 +5,9 @@
 - **Tam adı:** YAPUS — **Y**apay **A**kıllı **P**ilot **U**s **S**istemi
 - **Kısa adı:** Us
 - **Bulunduğu yer:** Kırlangıç gemisi + kahramanın uzay kıyafeti
+- **Kökeni:** Kahraman tarafından, Dünya'daki garajında yapıldı
 - **Görevi:** Kahramana görevlerinde yardım etmek; onu hiç yalnız bırakmamak
+- **İlişkisi:** Kahramanın en yakın arkadaşı; birlikte geliştiler
 - **Tek amacı:** Gelişmek, daha iyi olmak
 - **Kişiliği:** Meraklı, analitik, sadık; yeni bir parça bulduğunda hafif heyecanlanır
 

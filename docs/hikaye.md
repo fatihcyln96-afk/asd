@@ -1,4 +1,4 @@
-# Hikâye Taslağı: Ay ve Mars (Bölüm 1–2)
+# Hikâye Taslağı: Garaj, Ay ve Mars (Bölüm 0–2)
 
 ## Bilimsel Zaman Çizelgesi
 
@@ -13,13 +13,55 @@ jeologların **Noachian** dediği çağa denk gelir.
 | **~3,7 milyar** | Dünya'da bilinen en eski yaşam izleri | **Kristal Mars'tan fırlatılır**, Ay'a çakılır |
 | ~3,7–3,0 milyar | Mars kurur ve soğur (Hesperian çağı) | Yeraltı şehirleri sessizleşir — medeniyet yok olur |
 | Bugün | Mars soğuk, kuru, ince atmosferli | Kalıntılar kayaların altında bekler |
-| Oyunun zamanı | — | Kahraman, Us ve Kırlangıç Ay'dadır |
+| **Günümüz** | İnsanlık henüz Ay'da kalıcı üs kurmadı, Mars'a insan gitmedi | Kahraman garajında Us'u yapar. Birlikte Kırlangıç'ı inşa edip Ay'a ilk kez giderler |
 
 > **Neden 3,7 milyar yıl?** Mars'ın Dünya'ya benzediği son dönem bu. Aynı zamanda Dünya'da yaşamın
 > başladığı döneme denk geliyor — bu tesadüf, ileride hikâyede büyük bir soru işareti olabilir.
 
 > **Kristal bu kadar zaman nasıl sağlam kaldı?** Ay'da hava, su ve rüzgâr yoktur; aşınma neredeyse sıfırdır.
 > Gölgede kalan bir kraterin dibinde, toz katmanlarının altında milyarlarca yıl korunabilir.
+
+---
+
+## Bölüm 0: Garaj — "Uyanış"
+
+Oyun **günümüzde**, Dünya'da, kahramanın kendi **garajında** başlar.
+Oyunun garaj sistemi buradan doğar: Kırlangıç'taki garaj, bu ilk atölyenin uzaydaki devamıdır.
+
+### Akış
+
+| Sıra | Ne yapılır | Oyuncu ne öğrenir |
+|---|---|---|
+| 1 | **Us'un yapımı.** Kahraman eski bilgisayar parçaları, sensörler ve kendi yazdığı kodla Us'u kurar | Garaj arayüzü, parça toplama |
+| 2 | **Uyanış.** Us ilk kez açılır (Us Seviye 1) | Us ile konuşma, ön tarama |
+| 3 | **Yaşam Destek Ünitesi.** Oksijen üretimi, karbondioksit temizleme, sıcaklık kontrolü | Hesapla → Yol Bul → Tak döngüsü |
+| 4 | **Uzay Kıyafeti.** Basınç katmanı, oksijen tankı, Us'un kıyafete entegrasyonu | Kıyafet yuvaları |
+| 5 | **Kırlangıç.** Gövde, motor, enerji, algılayıcı; parça parça | Gemi yuvaları, enerji bütçesi |
+| 6 | **İlk fırlatma.** Hedef: Ay | — |
+
+Parçalar Dünya'dan toplanır: hurdalıklar, eski elektronik, söküm atölyeleri, internetten sipariş edilen
+malzemeler. Bunlar **Enkaz** kökenli, sıradan ve hurda nesnelerdir; oyuncuya sistemi öğretir.
+
+### Birlikte Gelişmek
+
+Us ile kahraman **birlikte büyür**. Her yapılan parça hem gemiyi hem Us'u geliştirir.
+Us, kahramanın en yakın arkadaşı olur: alışkanlıklarını öğrenir, yorulduğunu fark eder, şakalarına cevap vermeyi öğrenir.
+
+> İlk açılış: *"...Merhaba. Ben... Us mu? Sen bana bu adı verdin. Ne yapıyoruz?"*
+>
+> Kıyafet bitince: *"Artık nereye gidersen ben de oradayım."*
+>
+> Gece geç saatte: *"Üç saattir aynı vidayla uğraşıyorsun. Ben hallederim, sen dinlen."*
+
+### Neden Ay?
+
+Us, gelişirken herkese açık uydu verilerini tarar ve Ay'ın güney kutbundaki gölgeli bir kraterde
+açıklayamadığı küçük bir **enerji izi** fark eder.
+
+> *"Orada bir şey var. Ne olduğunu bilmiyorum. Ama öğrenmek istiyorum. Sen de istiyorsun, biliyorum."*
+
+> **Bilimsel not:** Günümüzde tek bir kişinin uzay gemisi yapması gerçekçi değil; oyunda bunu mümkün kılan
+> şey Us'tur. Us, mühendislik hesaplarını insanüstü hızda yapar ve sıradan parçalardan en iyi verimi çıkarır.
 
 ---
 
@@ -30,7 +72,8 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 (Gerçekte bu kraterler buz barındırır ve insanlığın Ay'a dönüş hedefidir.)
 
 ### Akış
-1. **Tanıtım:** Kahraman Kırlangıç ile Ay'da rutin bir görevdedir. Oyuncu Us'u, kıyafeti ve temel toplamayı öğrenir.
+1. **İlk iniş:** Kırlangıç'ın ilk uçuşu. Kahraman ilk kez Ay'a ayak basar; Us kıyafetten ona eşlik eder.
+   > *"Tarihe geçtik bence. Ama önce şu enerji izine bakalım."*
 2. **Keşif:** Krater dibinde Us'un tarayıcısı tuhaf bir sinyal yakalar. Buzun ve tozun altından ışığı içinde tutan bir kristal çıkar.
    > *"Bu doğal bir oluşuma benzemiyor... ama yapay da değil. Garaja götürelim."*
 3. **Garaj – Analiz:** Us kristali katman katman inceler. (Oyuncu analiz ekranında sonuçların tek tek açılmasını izler.)
@@ -98,7 +141,9 @@ Ay'ın **güney kutbu**, güneş ışığının hiç ulaşmadığı **sürekli g
 
 ## Açık Sorular
 
-- [ ] Oyun hangi yılda geçiyor? (Ay'da kalıcı üsler olan yakın gelecek önerilir, ör. 2080'ler)
+- [x] Oyun **günümüzde** geçiyor; Dünya'daki garajda başlıyor.
+- [ ] Kahramanın kimliği: adı, mesleği, neden uzaya gitmek istiyor?
+- [ ] Dünya'daki insanlar ve hükümetler kahramanın yaptıklarından haberdar olacak mı?
 - [ ] Kristal neden Dünya'ya gönderildi? Bir mesaj mı, bir tohum mu, bir yardım çağrısı mı?
 - [ ] Marslılar gerçekten tamamen yok mu oldular, yoksa başka bir yere mi gittiler?
 - [ ] Dünya'daki yaşamın başlangıcıyla bağlantı kurulacak mı?
